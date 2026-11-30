@@ -1,14 +1,78 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "28/11/2026 20:10",
+ "atualizado_em": "30/11/2026 18:51",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "28/11/2026",
+   "data": "30/11/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Tramontina adota novo acabamento para os cabos de madeira de suas ferramentas",
+   "data": "30/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "Os cabos de madeira das ferramentas da Tramontina passam a receber acabamento com cera à base de água, em substituição ao tradicional verniz UV. A mudança faz parte de uma busca contínua da empresa por alternativas...",
+   "link": "http://www.revistaanamaco.com.br/tramontina-adota-novo-acabamento-para-os-cabos-de-madeira-de-suas-ferramentas",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Breno Barros, do Grupo Aço Cearense, recebe Prêmio Empresas que Cuidam",
+   "data": "30/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "O diretor de Recursos Humanos do Grupo Aço Cearense, Breno Barros, conquistou o 2º lugar na categoria Profissional de RH do Ano, na quarta edição do Prêmio Empresas que Cuidam, promovido pela Unimed Fortaleza",
+   "link": "http://www.revistaanamaco.com.br/breno-barros-do-grupo-aco-cearense-recebe-premio-empresas-que-cuidam--",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Dexco prepara expansão para 2027, ano em que a Deca celebrará 80 anos",
+   "data": "30/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Dexco prepara, para o ano que vem, uma agenda de investimentos, experiências e relacionamento com arquitetos, designers, parceiros comerciais e consumidores. Entre os principais movimentos estão a expansão regional...",
+   "link": "http://www.revistaanamaco.com.br/dexco-prepara-expansao-para-2027-ano-em-que-a-deca-celebrara-80-anos-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Após 38 anos de atuação na Atlas, Márcio Atz anuncia sua saída da empresa",
+   "data": "30/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "Márcio Atz, diretor-geral da Atlas, acaba de anunciar que, ao final de 2026, vai encerrar sua trajetória na empresa. De acordo com ele, a transição está sendo conduzida de forma planejada em alinhamento com as demais...",
+   "link": "http://www.revistaanamaco.com.br/apos-38-anos-de-atuacao-na-atlas-marcio-atz-anuncia-sua-saida-da-empresa",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Varejo Online Tem Alta de 4,4% nas Vendas no Período da Black Friday, Diz Confi",
+   "data": "30/11/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de 1º de novembro até o dia 29, o faturamento do varejo online somou R$ 52,3 bilhões, avanço de 12,8% na comparação anual O post Varejo...",
+   "link": "https://forbes.com.br/forbes-money/2026/11/varejo-online-tem-alta-de-44-nas-vendas-no-periodo-da-black-friday-diz-confi/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Construção Civil Tem Saldo Negativo de 15,4 Mil Empregos em Outubro, Pior Resultado em 11 Meses, Mostra Caged",
+   "data": "30/11/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Setor se junta à indústria e à agropecuária no saldo negativo de outubro; Caged de outubro foi o pior desde 2020 O post Construção Civil Tem Saldo...",
+   "link": "https://forbes.com.br/forbes-money/2026/11/caged-outubro-construcao-civil/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Com aporte de R$ 20 milhões, Basf inaugura Centro de Inovação Poliuretanos",
+   "data": "29/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Basf inaugurou, em meados de novembro, um Centro de Inovação Poliuretanos, localizado no Complexo Industrial de Batistini, em São Bernardo do Campo (SP). Resultado de um investimento de mais de R$ 20 milhões, a...",
+   "link": "http://www.revistaanamaco.com.br/com-aporte-de-r-20-milhoes-basf-inaugura-centro-de-inovacao-poliuretanos-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Varejo físico caiu 1,1% em outubro",
+   "data": "29/11/2026",
+   "fonte": "Anamaco",
+   "resumo": "O varejo físico brasileiro registrou retração de 1,1% no fluxo de visitantes em outubro, na comparação com o mesmo mês do ano passado. Apesar do resultado negativo, a análise dos dias úteis e sábados revela um...",
+   "link": "http://www.revistaanamaco.com.br/varejo-fisico-caiu-11-em-outubro-",
+   "aba": "demanda"
   },
   {
    "titulo": "Expo Ferramentas Brasil estreia em 2027 com foco em negócios e novos canais",
@@ -24,22 +88,6 @@ window.DADOS = {
    "fonte": "Anamaco",
    "resumo": "A Rede GMinas realizou, durante sua Assembleia Geral, a eleição, por aclamação, do empresário Gabriel Lemos, proprietário da LarShop, de Poços de Caldas (MG), para a presidência da entidade. Ele assumirá,...",
    "link": "http://www.revistaanamaco.com.br/gabriel-lemos-e-eleito-presidente-da-rede-gminas-e-assumira-em-janeiro-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Do Tubo À Smart TV: Como a Televisão Mudou de Tecnologia e Ganhou Funções",
-   "data": "28/11/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Presente em 93,9% dos lares brasileiros, a TV deixou para trás a programação em horário fixo e está cada vez mais interativa O post Do Tubo À Smart...",
-   "link": "https://forbes.com.br/forbes-tech/2026/11/do-tubo-a-smart-tv-como-a-televisao-mudou-de-tecnologia-e-ganhou-funcoes/",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Este Colecionador de Arte Está Construindo um dos Grupos Gastronômicos Mais Interessantes dos EUA",
-   "data": "28/11/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Sem experiência na cozinha, Andre Sakhai aplica a lógica da curadoria de arte para criar um império de alta gastronomia em Miami que desafia os...",
-   "link": "https://forbes.com.br/forbes-life/2026/11/este-colecionador-de-arte-esta-construindo-um-dos-grupos-gastronomicos-mais-interessantes-dos-eua/",
    "aba": "geral"
   },
   {
@@ -81,60 +129,12 @@ window.DADOS = {
    "resumo": "A industrialização da construção e o intercâmbio de tecnologias capazes de ampliar a produtividade do setor brasileiro estiveram no centro de mais uma agenda da missão empresarial à China. Em Changsha, o presidente...",
    "link": "https://cbic.org.br/missao-a-china-cbic-discute-solucoes-para-construcao-industrializada-com-broad-group/",
    "aba": "custos"
-  },
-  {
-   "titulo": "Felipe Hansen é reconhecido por sua contribuição ao desenvolvimento do País",
-   "data": "26/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "Felipe Hansen, CEO do Grupo CRH, presidente do Conselho de Administração do Grupo Tigre e presidente do Instituto Carlos Roberto Hansen foi homenageado na categoria Máster na 29ª edição do Programa Empreendedor do...",
-   "link": "http://www.revistaanamaco.com.br/felipe-hansen-e-reconhecido-por-sua-contribuicao-ao-desenvolvimento-do-pais",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Otimismo menor na construção",
-   "data": "26/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Índice de Confiança da Construção, do Instituto Brasileiro de Economia da Fundação Getulio Vargas, caiu 4,9 pontos em novembro, para 85,8 pontos. Em médias móveis trimestrais, o índice recuou 2,0 pontos, para 89,0...",
-   "link": "http://www.revistaanamaco.com.br/otimismo-menor-na-construcao-2",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Iluminação brasileira projeta mais de US$ 2 milhões em novos negócios no Canadá",
-   "data": "26/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A indústria brasileira de iluminação marcou presença em Toronto, no Canadá, entre os dias 16 e 19 de novembro, em uma iniciativa de internacionalização promovida pela Abilux por meio do Projeto de Exportação Lux...",
-   "link": "http://www.revistaanamaco.com.br/iluminacao-brasileira-projeta-mais-de-us-2-milhoes-em-novos-negocios-no-canada",
-   "aba": "custos"
-  },
-  {
-   "titulo": "InterCement Brasil celebra 20 anos de parceria com a Childhood Brasil",
-   "data": "26/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A InterCement Brasil foi homenageada pela Childhood Brasil pelo pioneirismo e compromisso com o Programa Na Mão Certa, iniciativa que mobiliza empresas, poder público e sociedade civil contra a exploração sexual...",
-   "link": "http://www.revistaanamaco.com.br/intercement-brasil-celebra-20-anos-de-parceria-com-a-childhood-brasil",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Cerbras posiciona-se entre as melhores indústrias para trabalhar no Brasil",
-   "data": "26/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Cerbras conquistou, este ano, o selo GPTW, figurando, pela sexta vez, entre as melhores indústrias para se trabalhar no Brasil na categoria Grandes Empresas. A premiação reconhece as organizações que se destacam...",
-   "link": "http://www.revistaanamaco.com.br/cerbras-posiciona-se-entre-as-melhores-industrias-para-trabalhar-no-brasil-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Ademi-AL: Prêmio Master Ademi 2026 reconhece os destaques do mercado imobiliário alagoano",
-   "data": "26/11/2026",
-   "fonte": "CBIC",
-   "resumo": "O mercado imobiliário alagoano terá uma noite de celebração e reconhecimento nesta sexta-feira, 27 de novembro, com a realização do Prêmio Master Ademi 2026. Considerada a maior premiação do setor em Alagoas, a...",
-   "link": "https://cbic.org.br/ademi-al-premio-master-ademi-2026-reconhece-os-destaques-do-mercado-imobiliario-alagoano/",
-   "aba": "insumos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "28/11/2026"
+   "data": "30/11/2026"
   }
  },
  "mensais": {
