@@ -1,14 +1,94 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "30/11/2026 18:51",
+ "atualizado_em": "02/12/2026 03:24",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "30/11/2026",
+   "data": "02/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Pessimismo acentuado no comércio",
+   "data": "01/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Índice de Confiança do Comércio, do FGV Ibre, caiu 8,2 pontos em novembro, para 74,9 pontos sendo o menor nível desde março de 2021 (74,3 pontos). No mês, houve queda da confiança em todos os seis segmentos pesquisados",
+   "link": "http://www.revistaanamaco.com.br/pessimismo-acentuado-no-comercio",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Após 38 anos de atuação na Atlas, Márcio Atz anuncia sua saída da empresa",
+   "data": "01/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Márcio Atz, diretor-geral da Atlas, acaba de anunciar que, ao final de 2026, vai encerrar sua trajetória na empresa. De acordo com ele, a transição está sendo conduzida de forma planejada em alinhamento com as demais...",
+   "link": "http://www.revistaanamaco.com.br/apos-38-anos-de-atuacao-na-atlas-marcio-atz-anuncia-sua-saida-da-empresa",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Reincidência na inadimplência atingiu 88,26% dos consumidores em outubro",
+   "data": "01/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Em outubro, o Indicador de Reincidência de Pessoas Físicas, apurado pela CNDL e pelo SPC Brasil, revelou o segundo mês consecutivo de recorde no número de consumidores negativados que já havia figurado nas listas de...",
+   "link": "http://www.revistaanamaco.com.br/reincidencia-na-inadimplencia-atingiu-8826-dos-consumidores-em-outubro",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Arcione Piva é homenageado durante Prêmio Inovação Porto Alegre",
+   "data": "01/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Arcione Piva, sócio-fundador da Elevato e presidente do Sindilojas Porto Alegre, foi homenageado com a Comenda de Inovação 2026, durante a 4ª edição do Prêmio Inovação Porto Alegre. A honraria é destinada  a...",
+   "link": "http://www.revistaanamaco.com.br/arcione-piva-e-homenageado-durante-premio-inovacao-porto-alegre",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Anjo Tintas conquista recertificação ESG pelo terceiro ano consecutivo",
+   "data": "01/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Anjo Tintas conquistou a recertificação ESG pelo terceiro ano consecutivo, após auditoria realizada pela GCS Certificadora.  Foram auditadas as áreas de governança, meio ambiente, segurança, recursos humanos,...",
+   "link": "http://www.revistaanamaco.com.br/anjo-tintas-conquista-recertificacao-esg-pelo-terceiro-ano-consecutivo-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Varejo Tem Vendas 17% Maiores em Novembro, Diz Itaú",
+   "data": "01/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. As transações realizadas no varejo online cresceram 23,7% no acumulado do mês O post Varejo Tem Vendas 17% Maiores em Novembro, Diz Itaú apareceu...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/varejo-tem-vendas-17-maiores-em-novembro-diz-itau/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
+   "data": "01/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A industrialização dos processos construtivos, o investimento em formação profissional e a atração de mão de obra para a indústria são as apostas de diferentes segmentos da construção que se manifestaram no painel...",
+   "link": "https://cbic.org.br/conexao-cbic-segmentos-apostam-em-futuro-com-industrializacao-formacao-e-atracao-de-mao-de-obra/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Conexão CBIC: setor da construção reforça defesa do adiamento da implantação da reforma tributária em debate com parlamentares",
+   "data": "01/12/2026",
+   "fonte": "CBIC",
+   "resumo": "Reforma tributária, juros elevados e mudanças na jornada de trabalho estiveram entre os principais temas do painel “Desafios políticos e econômicos para o Brasil em 2027”, realizado nesta terça-feira (1º), durante o...",
+   "link": "https://cbic.org.br/conexao-cbic-setor-da-construcao-reforca-defesa-do-adiamento-da-implantacao-da-reforma-tributaria-em-debate-com-parlamentares/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "Conexão CBIC reúne lideranças e autoridades para discutir caminhos da construção em 2027",
+   "data": "01/12/2026",
+   "fonte": "CBIC",
+   "resumo": "Representantes do setor construção, autoridades públicas e lideranças empresariais se reuniram nesta terça-feira (1º), em Brasília, para a segunda edição do Conexão CBIC. O encontro, promovido pela Câmara Brasileira...",
+   "link": "https://cbic.org.br/conexao-cbic-reune-liderancas-e-autoridades-para-discutir-caminhos-da-construcao-em-2027/",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Construção civil gera 193 mil empregos formais até outubro de 2026",
+   "data": "01/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A indústria da construção civil gerou 193.494 empregos com carteira assinada entre janeiro e outubro de 2026, respondendo por 15,31% das novas vagas formais criadas no país. Os dados são do Novo Cadastro Geral de...",
+   "link": "https://cbic.org.br/construcao-civil-gera-193-mil-empregos-formais-ate-outubro-de-2026/",
+   "aba": "demanda"
   },
   {
    "titulo": "Tramontina adota novo acabamento para os cabos de madeira de suas ferramentas",
@@ -35,30 +115,6 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "Após 38 anos de atuação na Atlas, Márcio Atz anuncia sua saída da empresa",
-   "data": "30/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "Márcio Atz, diretor-geral da Atlas, acaba de anunciar que, ao final de 2026, vai encerrar sua trajetória na empresa. De acordo com ele, a transição está sendo conduzida de forma planejada em alinhamento com as demais...",
-   "link": "http://www.revistaanamaco.com.br/apos-38-anos-de-atuacao-na-atlas-marcio-atz-anuncia-sua-saida-da-empresa",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Varejo Online Tem Alta de 4,4% nas Vendas no Período da Black Friday, Diz Confi",
-   "data": "30/11/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de 1º de novembro até o dia 29, o faturamento do varejo online somou R$ 52,3 bilhões, avanço de 12,8% na comparação anual O post Varejo...",
-   "link": "https://forbes.com.br/forbes-money/2026/11/varejo-online-tem-alta-de-44-nas-vendas-no-periodo-da-black-friday-diz-confi/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Construção Civil Tem Saldo Negativo de 15,4 Mil Empregos em Outubro, Pior Resultado em 11 Meses, Mostra Caged",
-   "data": "30/11/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Setor se junta à indústria e à agropecuária no saldo negativo de outubro; Caged de outubro foi o pior desde 2020 O post Construção Civil Tem Saldo...",
-   "link": "https://forbes.com.br/forbes-money/2026/11/caged-outubro-construcao-civil/",
-   "aba": "demanda"
-  },
-  {
    "titulo": "Com aporte de R$ 20 milhões, Basf inaugura Centro de Inovação Poliuretanos",
    "data": "29/11/2026",
    "fonte": "Anamaco",
@@ -73,68 +129,12 @@ window.DADOS = {
    "resumo": "O varejo físico brasileiro registrou retração de 1,1% no fluxo de visitantes em outubro, na comparação com o mesmo mês do ano passado. Apesar do resultado negativo, a análise dos dias úteis e sábados revela um...",
    "link": "http://www.revistaanamaco.com.br/varejo-fisico-caiu-11-em-outubro-",
    "aba": "demanda"
-  },
-  {
-   "titulo": "Expo Ferramentas Brasil estreia em 2027 com foco em negócios e novos canais",
-   "data": "28/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A cidade de São Paulo vai sediar, em 2027, a primeira edição da Expo Ferramentas Brasil. A feira será realizada de 21 a 24 de junho, no Distrito Anhembi, integrada à Eletrolar Show All Connected",
-   "link": "http://www.revistaanamaco.com.br/expo-ferramentas-brasil-estreia-em-2027-com-foco-em-negocios-e-novos-canais-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Gabriel Lemos é eleito presidente da Rede Gminas e assumirá em janeiro",
-   "data": "28/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Rede GMinas realizou, durante sua Assembleia Geral, a eleição, por aclamação, do empresário Gabriel Lemos, proprietário da LarShop, de Poços de Caldas (MG), para a presidência da entidade. Ele assumirá,...",
-   "link": "http://www.revistaanamaco.com.br/gabriel-lemos-e-eleito-presidente-da-rede-gminas-e-assumira-em-janeiro-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Avaliações melhores sobre o presente",
-   "data": "27/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Índice de Confiança da Indústria, do FGV Ibre, subiu 0,4 ponto em novembro, para 91,4 pontos. Em médias móveis trimestrais, o indicador recuou 0,8 ponto, para 91,2 pontos. No mês, houve queda da confiança em nove...",
-   "link": "http://www.revistaanamaco.com.br/avaliacoes-melhores-sobre-o-presente",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Brasil registrou, em outubro, 75,55 milhões de consumidores negativados",
-   "data": "27/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A inadimplência no Brasil atingiu o maior patamar da série histórica em outubro, com 75,55 milhões de consumidores negativados. O dado faz parte do Indicador de Inadimplência da Confederação Nacional de Dirigentes...",
-   "link": "http://www.revistaanamaco.com.br/brasil-registrou-em-outubro-7555-milhoes-de-consumidores-negativados-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Instituto Brasileiro do PVC promove o 1º Prêmio IBPVC de Sustentabilidade",
-   "data": "27/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "Com o objetivo de valorizar, reconhecer e promover iniciativas de sustentabilidade desenvolvidas pelas empresas associadas ao IBPVC, promovendo práticas responsáveis e contribuindo para o desenvolvimento sustentável...",
-   "link": "http://www.revistaanamaco.com.br/instituto-brasileiro-do-pvc-promove-o-1-premio-ibpvc-de-sustentabilidade-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Conexão CBIC: falta pouco para o encontro que debate o futuro da construção",
-   "data": "27/11/2026",
-   "fonte": "CBIC",
-   "resumo": "Falta pouco para a segunda edição do Conexão CBIC, que acontece nesta terça-feira (1º), em Brasília. Com foco nos desafios e nas oportunidades da construção civil em 2027, o encontro promovido pela Câmara Brasileira...",
-   "link": "https://cbic.org.br/conexao-cbic-falta-pouco-para-o-encontro-que-debate-o-futuro-da-construcao/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Missão à China: CBIC discute soluções para construção industrializada com Broad Group",
-   "data": "27/11/2026",
-   "fonte": "CBIC",
-   "resumo": "A industrialização da construção e o intercâmbio de tecnologias capazes de ampliar a produtividade do setor brasileiro estiveram no centro de mais uma agenda da missão empresarial à China. Em Changsha, o presidente...",
-   "link": "https://cbic.org.br/missao-a-china-cbic-discute-solucoes-para-construcao-industrializada-com-broad-group/",
-   "aba": "custos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "30/11/2026"
+   "data": "02/12/2026"
   }
  },
  "mensais": {
