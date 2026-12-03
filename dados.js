@@ -1,14 +1,102 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "02/12/2026 03:24",
+ "atualizado_em": "03/12/2026 07:52",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "02/12/2026",
+   "data": "03/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Incorporadora Vê Moradia Estudantil Como ‘Produto Anticrise’ do Mercado Imobiliário e Mira R$ 1 Bilhão até 2030",
+   "data": "03/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Altma dá primeiros passos para lançar projeto às margens da USP com R$ 100 milhões de VGV e mais de 300 leitos O post Incorporadora Vê Moradia...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/altma-expande-moradia-estudantil/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Custos sobem menos",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Dados do Departamento de Economia do SindusCon-SP mostram que, em novembro, o CUB da construção civil no Estado de São Paulo, nas obras não incluídas na desoneração da folha de pagamentos, registrou alta de 0,08%. O...",
+   "link": "http://www.revistaanamaco.com.br/custos-sobem-menos3",
+   "aba": "custos"
+  },
+  {
+   "titulo": "Tintas Iquine planta 400 mudas nativas da Mata Atlântica em Pernambuco",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Tintas Iquine realizou uma ação de reflorestamento com o plantio de 400 mudas nativas da Mata Atlântica em Jaboatão dos Guararapes (PE). A iniciativa integra a adesão da empresa ao Plantar Juntos, programa criado...",
+   "link": "http://www.revistaanamaco.com.br/tintas-iquine-planta-400-mudas-nativas-da-mata-atlantica-em-pernambuco",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Com aporte de mais de R$ 300 milhões, Obramax inaugura duas lojas no DF",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Obramax inaugurou nesta terça-feira (01 de dezembro) suas primeiras lojas no Distrito Federal, localizadas no Setor de Indústria e Abastecimento (SIA) e em Taguatinga. As duas operações receberam investimento...",
+   "link": "http://www.revistaanamaco.com.br/com-aporte-de-mais-de-r-300-milhoes-obramax-inaugura-duas-lojas-no-df-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Intenção de investimento e expectativas da indústria caem ao menor nível em seis anos",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "De acordo com a  Sondagem Industrial, divulgada pela CNI, a intenção de investimento da indústria caiu 2,6 pontos em novembro, de 52,6 para 50 pontos, o que representa o menor nível para o indicador desde julho de...",
+   "link": "http://www.revistaanamaco.com.br/intencao-de-investimento-e-expectativas-da-industria-caem-ao-menor-nivel-em-seis-anos-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Abramat reúne cadeia da construção para projetar os caminhos de 2027",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Com o objetivo de compartilhar perspectivas de mercado e construir uma agenda estratégica comum para o próximo ano, a Abramat realizou, em 01 de dezembro, em São Paulo, o Encontro de Lideranças Abramat 2026",
+   "link": "http://www.revistaanamaco.com.br/abramat-reune-cadeia-da-construcao-para-projetar-os-caminhos-de-2027",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Gerdau e Gustavo Werneck são líderes em reputação na indústria do aço no Brasil",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Gerdau e seu CEO, Gustavo Werneck, foram destaque durante a 13ª edição do Ranking Merco Empresas 2026, premiação que avalia a reputação das principais empresas e líderes empresariais do País",
+   "link": "http://www.revistaanamaco.com.br/gerdau-e-gustavo-werneck-sao-lideres-em-reputacao-na-industria-do-aco-no-brasil-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "ArcelorMittal Brasil é premiada por projeto de preservação hídrica",
+   "data": "02/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O projeto “Inteligência Artificial a Serviço da Resiliência Climática: Estudo de Previsibilidade da Água nas Bacias Hidrográficas de ArcelorMittal Longos Brasil” recebeu destaque internacional durante a 31ª...",
+   "link": "http://www.revistaanamaco.com.br/arcelormittal-brasil-e-premiada-por-projeto-de-preservacao-hidrica-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Construção cresce 2% no terceiro trimestre do ano em relação aos três meses anteriores",
+   "data": "02/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A construção cresceu 2% no terceiro trimestre de 2026 em relação aos três meses anteriores. É importante destacar que de abril a junho o setor apresentou estabilidade (0,1%) em relação a janeiro a março. Esses dados...",
+   "link": "https://cbic.org.br/construcao-cresce-2-no-terceiro-trimestre-do-ano-em-relacao-aos-tres-meses-anteriores/",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Conexão CBIC: Governo sinaliza manutenção de crédito para o mercado imobiliário apesar de ajuste fiscal",
+   "data": "02/12/2026",
+   "fonte": "CBIC",
+   "resumo": "Dias após a aprovação do ajuste fiscal no Congresso Nacional, autoridades do governo presentes ao Conexão CBIC, nesta terça-feira (1º/12), confirmaram a manutenção da disponibilidade de funding para o setor...",
+   "link": "https://cbic.org.br/conexao-cbic-governo-sinaliza-manutencao-de-credito-para-o-mercado-imobiliario-apesar-de-ajuste-fiscal/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Cravação de estacas no mar para a construção da Ponte Salvador–Itaparica envolve operação complexa na Baía de Todos-os-Santos",
+   "data": "02/12/2026",
+   "fonte": "O Empreiteiro",
+   "resumo": "A operação de cravação das estacas metálicas para a construção da Ponte Salvador–Itaparica está sendo realizada a partir de Vera Cruz (Ilha de Itaparica), em direção a Salvador, e mobiliza balsas que… O post Cravação...",
+   "link": "https://revistaoe.com.br/construcao-ponte-salvador-itaparica-estacas-no-mar/",
+   "aba": "geral"
   },
   {
    "titulo": "Pessimismo acentuado no comércio",
@@ -41,100 +129,12 @@ window.DADOS = {
    "resumo": "Arcione Piva, sócio-fundador da Elevato e presidente do Sindilojas Porto Alegre, foi homenageado com a Comenda de Inovação 2026, durante a 4ª edição do Prêmio Inovação Porto Alegre. A honraria é destinada  a...",
    "link": "http://www.revistaanamaco.com.br/arcione-piva-e-homenageado-durante-premio-inovacao-porto-alegre",
    "aba": "geral"
-  },
-  {
-   "titulo": "Anjo Tintas conquista recertificação ESG pelo terceiro ano consecutivo",
-   "data": "01/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Anjo Tintas conquistou a recertificação ESG pelo terceiro ano consecutivo, após auditoria realizada pela GCS Certificadora.  Foram auditadas as áreas de governança, meio ambiente, segurança, recursos humanos,...",
-   "link": "http://www.revistaanamaco.com.br/anjo-tintas-conquista-recertificacao-esg-pelo-terceiro-ano-consecutivo-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Varejo Tem Vendas 17% Maiores em Novembro, Diz Itaú",
-   "data": "01/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. As transações realizadas no varejo online cresceram 23,7% no acumulado do mês O post Varejo Tem Vendas 17% Maiores em Novembro, Diz Itaú apareceu...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/varejo-tem-vendas-17-maiores-em-novembro-diz-itau/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
-   "data": "01/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A industrialização dos processos construtivos, o investimento em formação profissional e a atração de mão de obra para a indústria são as apostas de diferentes segmentos da construção que se manifestaram no painel...",
-   "link": "https://cbic.org.br/conexao-cbic-segmentos-apostam-em-futuro-com-industrializacao-formacao-e-atracao-de-mao-de-obra/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Conexão CBIC: setor da construção reforça defesa do adiamento da implantação da reforma tributária em debate com parlamentares",
-   "data": "01/12/2026",
-   "fonte": "CBIC",
-   "resumo": "Reforma tributária, juros elevados e mudanças na jornada de trabalho estiveram entre os principais temas do painel “Desafios políticos e econômicos para o Brasil em 2027”, realizado nesta terça-feira (1º), durante o...",
-   "link": "https://cbic.org.br/conexao-cbic-setor-da-construcao-reforca-defesa-do-adiamento-da-implantacao-da-reforma-tributaria-em-debate-com-parlamentares/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "Conexão CBIC reúne lideranças e autoridades para discutir caminhos da construção em 2027",
-   "data": "01/12/2026",
-   "fonte": "CBIC",
-   "resumo": "Representantes do setor construção, autoridades públicas e lideranças empresariais se reuniram nesta terça-feira (1º), em Brasília, para a segunda edição do Conexão CBIC. O encontro, promovido pela Câmara Brasileira...",
-   "link": "https://cbic.org.br/conexao-cbic-reune-liderancas-e-autoridades-para-discutir-caminhos-da-construcao-em-2027/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Construção civil gera 193 mil empregos formais até outubro de 2026",
-   "data": "01/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A indústria da construção civil gerou 193.494 empregos com carteira assinada entre janeiro e outubro de 2026, respondendo por 15,31% das novas vagas formais criadas no país. Os dados são do Novo Cadastro Geral de...",
-   "link": "https://cbic.org.br/construcao-civil-gera-193-mil-empregos-formais-ate-outubro-de-2026/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Tramontina adota novo acabamento para os cabos de madeira de suas ferramentas",
-   "data": "30/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "Os cabos de madeira das ferramentas da Tramontina passam a receber acabamento com cera à base de água, em substituição ao tradicional verniz UV. A mudança faz parte de uma busca contínua da empresa por alternativas...",
-   "link": "http://www.revistaanamaco.com.br/tramontina-adota-novo-acabamento-para-os-cabos-de-madeira-de-suas-ferramentas",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Breno Barros, do Grupo Aço Cearense, recebe Prêmio Empresas que Cuidam",
-   "data": "30/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "O diretor de Recursos Humanos do Grupo Aço Cearense, Breno Barros, conquistou o 2º lugar na categoria Profissional de RH do Ano, na quarta edição do Prêmio Empresas que Cuidam, promovido pela Unimed Fortaleza",
-   "link": "http://www.revistaanamaco.com.br/breno-barros-do-grupo-aco-cearense-recebe-premio-empresas-que-cuidam--",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Dexco prepara expansão para 2027, ano em que a Deca celebrará 80 anos",
-   "data": "30/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Dexco prepara, para o ano que vem, uma agenda de investimentos, experiências e relacionamento com arquitetos, designers, parceiros comerciais e consumidores. Entre os principais movimentos estão a expansão regional...",
-   "link": "http://www.revistaanamaco.com.br/dexco-prepara-expansao-para-2027-ano-em-que-a-deca-celebrara-80-anos-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Com aporte de R$ 20 milhões, Basf inaugura Centro de Inovação Poliuretanos",
-   "data": "29/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Basf inaugurou, em meados de novembro, um Centro de Inovação Poliuretanos, localizado no Complexo Industrial de Batistini, em São Bernardo do Campo (SP). Resultado de um investimento de mais de R$ 20 milhões, a...",
-   "link": "http://www.revistaanamaco.com.br/com-aporte-de-r-20-milhoes-basf-inaugura-centro-de-inovacao-poliuretanos-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Varejo físico caiu 1,1% em outubro",
-   "data": "29/11/2026",
-   "fonte": "Anamaco",
-   "resumo": "O varejo físico brasileiro registrou retração de 1,1% no fluxo de visitantes em outubro, na comparação com o mesmo mês do ano passado. Apesar do resultado negativo, a análise dos dias úteis e sábados revela um...",
-   "link": "http://www.revistaanamaco.com.br/varejo-fisico-caiu-11-em-outubro-",
-   "aba": "demanda"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "02/12/2026"
+   "data": "03/12/2026"
   }
  },
  "mensais": {
