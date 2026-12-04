@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "04/12/2026 04:27",
+ "atualizado_em": "04/12/2026 14:35",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,54 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Confiança recuou em todos os setores",
+   "data": "04/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Índice de Confiança do Empresário Industrial caiu nos 29 setores, nas cinco regiões brasileiras e entre todos os portes de empresas da indústria em novembro. É o que mostra levantamento divulgado pela Confederação...",
+   "link": "http://www.revistaanamaco.com.br/confianca-recuou-em-todos-os-setores-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Pormade se despede de Daniel Zini, seu diretor de Inovação e Novos Negócios",
+   "data": "04/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Pormade comunicou, por meio de suas redes sociais, o falecimento de Daniel Zini, diretor de Inovação e Novos Negócios da empresa. Após um tratamento contra o câncer, o executivo faleceu, em Curitiba (PR), em 03 de...",
+   "link": "http://www.revistaanamaco.com.br/pormade-se-despede-de-daniel-zini-seu-diretor-de-inovacao-e-novos-negocios-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Construção tem pior outubro em 10 anos",
+   "data": "04/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "De acordo com dados da Sondagem Indústria da Construção, divulgada pela CNI em parceria com a CBIC, em outubro, o índice que mede a evolução da atividade da indústria da construção caiu 1,4 ponto, para 44,2, menor...",
+   "link": "http://www.revistaanamaco.com.br/construcao-tem-pior-outubro-em-10-anos-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Inmetro tem novas regras para combater a venda de itens irregulares pela internet",
+   "data": "04/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A venda de produtos irregulares pela internet terá novas regras de fiscalização. Assinado, em 17 de novembro, o Marco Regulatório da Fiscalização do Comércio Eletrônico reúne os procedimentos que orientarão a atuação...",
+   "link": "http://www.revistaanamaco.com.br/inmetro-tem-novas-regras-para-combater-a-venda-de-itens-irregulares-pela-internet-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Conheça o Império Imobiliário de Amancio Ortega, Bilionário da Zara e Maior Investidor do Ramo no Mundo",
+   "data": "04/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Desde 2001, Amancio Ortega já desembolsou US$ 25 bilhões para adquirir 216 propriedades em 13 países, vendendo apenas 10 delas O post Conheça o...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/amancio-ortega-imperio-imobiliario/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
+   "data": "04/12/2026",
+   "fonte": "InfoMoney",
+   "resumo": "Volatilidade das carteiras disparou em novembro, mas especialistas veem oportunidades em fundos de papel e em lajes corporativas e galpões logísticos The post Analistas elegem 10 fundos imobiliários para investir até...",
+   "link": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
+   "aba": "demanda"
   },
   {
    "titulo": "Apoiado pela Resicolor, projeto em penitenciária une ressocialização e capacitação",
@@ -51,14 +99,6 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "Google Compra Edifício em Londres e Eleva Portfólio Imobiliário Local a Mais de R$ 16 Bilhões",
-   "data": "03/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Compra do imóvel de 37.400 m² reforça a aposta da Alphabet no polo europeu de inteligência artificial, região que já concentra operações de...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/oogle-compra-edificio-londres/",
-   "aba": "demanda"
-  },
-  {
    "titulo": "CBIC discute soluções de funding para a habitação de interesse social",
    "data": "03/12/2026",
    "fonte": "CBIC",
@@ -89,46 +129,6 @@ window.DADOS = {
    "resumo": "A Tintas Iquine realizou uma ação de reflorestamento com o plantio de 400 mudas nativas da Mata Atlântica em Jaboatão dos Guararapes (PE). A iniciativa integra a adesão da empresa ao Plantar Juntos, programa criado...",
    "link": "http://www.revistaanamaco.com.br/tintas-iquine-planta-400-mudas-nativas-da-mata-atlantica-em-pernambuco",
    "aba": "insumos"
-  },
-  {
-   "titulo": "Com aporte de mais de R$ 300 milhões, Obramax inaugura duas lojas no DF",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Obramax inaugurou nesta terça-feira (01 de dezembro) suas primeiras lojas no Distrito Federal, localizadas no Setor de Indústria e Abastecimento (SIA) e em Taguatinga. As duas operações receberam investimento...",
-   "link": "http://www.revistaanamaco.com.br/com-aporte-de-mais-de-r-300-milhoes-obramax-inaugura-duas-lojas-no-df-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Intenção de investimento e expectativas da indústria caem ao menor nível em seis anos",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "De acordo com a  Sondagem Industrial, divulgada pela CNI, a intenção de investimento da indústria caiu 2,6 pontos em novembro, de 52,6 para 50 pontos, o que representa o menor nível para o indicador desde julho de...",
-   "link": "http://www.revistaanamaco.com.br/intencao-de-investimento-e-expectativas-da-industria-caem-ao-menor-nivel-em-seis-anos-",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Abramat reúne cadeia da construção para projetar os caminhos de 2027",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Com o objetivo de compartilhar perspectivas de mercado e construir uma agenda estratégica comum para o próximo ano, a Abramat realizou, em 01 de dezembro, em São Paulo, o Encontro de Lideranças Abramat 2026",
-   "link": "http://www.revistaanamaco.com.br/abramat-reune-cadeia-da-construcao-para-projetar-os-caminhos-de-2027",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Gerdau e Gustavo Werneck são líderes em reputação na indústria do aço no Brasil",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Gerdau e seu CEO, Gustavo Werneck, foram destaque durante a 13ª edição do Ranking Merco Empresas 2026, premiação que avalia a reputação das principais empresas e líderes empresariais do País",
-   "link": "http://www.revistaanamaco.com.br/gerdau-e-gustavo-werneck-sao-lideres-em-reputacao-na-industria-do-aco-no-brasil-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "ArcelorMittal Brasil é premiada por projeto de preservação hídrica",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O projeto “Inteligência Artificial a Serviço da Resiliência Climática: Estudo de Previsibilidade da Água nas Bacias Hidrográficas de ArcelorMittal Longos Brasil” recebeu destaque internacional durante a 31ª...",
-   "link": "http://www.revistaanamaco.com.br/arcelormittal-brasil-e-premiada-por-projeto-de-preservacao-hidrica-",
-   "aba": "geral"
   }
  ],
  "diarios": {
