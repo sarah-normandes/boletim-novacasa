@@ -1,22 +1,78 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "03/12/2026 07:52",
+ "atualizado_em": "04/12/2026 04:27",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "03/12/2026",
+   "data": "04/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
-   "titulo": "Incorporadora Vê Moradia Estudantil Como ‘Produto Anticrise’ do Mercado Imobiliário e Mira R$ 1 Bilhão até 2030",
+   "titulo": "Apoiado pela Resicolor, projeto em penitenciária une ressocialização e capacitação",
+   "data": "03/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Por meio de uma parceria entre a Resicolor Tintas e a Secretaria de Estado de Justiça e Reintegração Social de Santa Catarina, 14 pessoas privadas de liberdade, na Penitenciária Sul, em Criciúma (SC), trabalham e se...",
+   "link": "http://www.revistaanamaco.com.br/apoiado-pela-resicolor-projeto-em-penitenciaria-une-ressocializacao-e-capacitacao-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Belgo Arames entre as empresas que mais promovem inovação aberta",
+   "data": "03/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Ranking 100 Open Startups 2026 aponta a Belgo Arames entre as empresas que mais promovem inovação aberta no Brasil. Pelo sexto ano consecutivo, a companhia figura entre as mais bem posicionadas da categoria...",
+   "link": "http://www.revistaanamaco.com.br/belgo-arames-entre-as-empresas-que-mais-promovem-inovacao-aberta",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Amanco Wavin e SOS Mata Atlântica vão monitorar a qualidade dos rios",
+   "data": "03/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Amanco Wavin firmou uma parceria com a SOS Mata Atlântica para apoiar um projeto de conservação dos recursos hídricos no Brasil, que mobiliza voluntários para acompanhamento da qualidade da água",
+   "link": "http://www.revistaanamaco.com.br/amanco-wavin-e-sos-mata-atlantica-vao-monitorar-a-qualidade-dos-rios-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "PIB da construção cresceu 2% no 3º trimestre",
+   "data": "03/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "De acordo com dados divulgados pelo IBGE, o PIB da construção cresceu 2% no 3º trimestre deste ano, na comparação com o 2º trimestre, na série com ajuste sazonal. O desempenho da construção contrastou com o da...",
+   "link": "http://www.revistaanamaco.com.br/pib-da-construcao-cresceu-2-no-3-trimestre",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Pauline Menegotti recebe Prêmio Mulher Empreendedora em SC",
+   "data": "03/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A trajetória de Pauline Menegotti Horn Cassou na indústria foi reconhecida durante a Sessão Solene de entrega do Prêmio Mulher Empreendedora, promovida pela Câmara Municipal de Jaraguá do Sul (SC). CEO do Grupo...",
+   "link": "http://www.revistaanamaco.com.br/pauline-menegotti-recebe-premio-mulher-empreendedora-em-sc",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Google Compra Edifício em Londres e Eleva Portfólio Imobiliário Local a Mais de R$ 16 Bilhões",
    "data": "03/12/2026",
    "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Altma dá primeiros passos para lançar projeto às margens da USP com R$ 100 milhões de VGV e mais de 300 leitos O post Incorporadora Vê Moradia...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/altma-expande-moradia-estudantil/",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Compra do imóvel de 37.400 m² reforça a aposta da Alphabet no polo europeu de inteligência artificial, região que já concentra operações de...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/oogle-compra-edificio-londres/",
    "aba": "demanda"
+  },
+  {
+   "titulo": "CBIC discute soluções de funding para a habitação de interesse social",
+   "data": "03/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A reunião da Comissão de Habitação de Interesse Social da Câmara Brasileira da Indústria da Construção (CBIC) debateu, nesta quarta-feira (02), na sede da entidade, em Brasília, oportunidades e possibilidades de...",
+   "link": "https://cbic.org.br/cbic-discute-solucoes-de-funding-para-a-habitacao-de-interesse-social/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário",
+   "data": "03/12/2026",
+   "fonte": "CBIC",
+   "resumo": "O governo federal publicou, nesta quarta-feira (2), em edição extra do Diário Oficial da União (DOU), o Decreto nº 13.194/2026, que altera a regulamentação da Contribuição Social sobre Bens e Serviços (CBS). A medida...",
+   "link": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
+   "aba": "custos"
   },
   {
    "titulo": "Custos sobem menos",
@@ -73,68 +129,12 @@ window.DADOS = {
    "resumo": "O projeto “Inteligência Artificial a Serviço da Resiliência Climática: Estudo de Previsibilidade da Água nas Bacias Hidrográficas de ArcelorMittal Longos Brasil” recebeu destaque internacional durante a 31ª...",
    "link": "http://www.revistaanamaco.com.br/arcelormittal-brasil-e-premiada-por-projeto-de-preservacao-hidrica-",
    "aba": "geral"
-  },
-  {
-   "titulo": "Construção cresce 2% no terceiro trimestre do ano em relação aos três meses anteriores",
-   "data": "02/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A construção cresceu 2% no terceiro trimestre de 2026 em relação aos três meses anteriores. É importante destacar que de abril a junho o setor apresentou estabilidade (0,1%) em relação a janeiro a março. Esses dados...",
-   "link": "https://cbic.org.br/construcao-cresce-2-no-terceiro-trimestre-do-ano-em-relacao-aos-tres-meses-anteriores/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Conexão CBIC: Governo sinaliza manutenção de crédito para o mercado imobiliário apesar de ajuste fiscal",
-   "data": "02/12/2026",
-   "fonte": "CBIC",
-   "resumo": "Dias após a aprovação do ajuste fiscal no Congresso Nacional, autoridades do governo presentes ao Conexão CBIC, nesta terça-feira (1º/12), confirmaram a manutenção da disponibilidade de funding para o setor...",
-   "link": "https://cbic.org.br/conexao-cbic-governo-sinaliza-manutencao-de-credito-para-o-mercado-imobiliario-apesar-de-ajuste-fiscal/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Cravação de estacas no mar para a construção da Ponte Salvador–Itaparica envolve operação complexa na Baía de Todos-os-Santos",
-   "data": "02/12/2026",
-   "fonte": "O Empreiteiro",
-   "resumo": "A operação de cravação das estacas metálicas para a construção da Ponte Salvador–Itaparica está sendo realizada a partir de Vera Cruz (Ilha de Itaparica), em direção a Salvador, e mobiliza balsas que… O post Cravação...",
-   "link": "https://revistaoe.com.br/construcao-ponte-salvador-itaparica-estacas-no-mar/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Pessimismo acentuado no comércio",
-   "data": "01/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Índice de Confiança do Comércio, do FGV Ibre, caiu 8,2 pontos em novembro, para 74,9 pontos sendo o menor nível desde março de 2021 (74,3 pontos). No mês, houve queda da confiança em todos os seis segmentos pesquisados",
-   "link": "http://www.revistaanamaco.com.br/pessimismo-acentuado-no-comercio",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Após 38 anos de atuação na Atlas, Márcio Atz anuncia sua saída da empresa",
-   "data": "01/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Márcio Atz, diretor-geral da Atlas, acaba de anunciar que, ao final de 2026, vai encerrar sua trajetória na empresa. De acordo com ele, a transição está sendo conduzida de forma planejada em alinhamento com as demais...",
-   "link": "http://www.revistaanamaco.com.br/apos-38-anos-de-atuacao-na-atlas-marcio-atz-anuncia-sua-saida-da-empresa",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Reincidência na inadimplência atingiu 88,26% dos consumidores em outubro",
-   "data": "01/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Em outubro, o Indicador de Reincidência de Pessoas Físicas, apurado pela CNDL e pelo SPC Brasil, revelou o segundo mês consecutivo de recorde no número de consumidores negativados que já havia figurado nas listas de...",
-   "link": "http://www.revistaanamaco.com.br/reincidencia-na-inadimplencia-atingiu-8826-dos-consumidores-em-outubro",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Arcione Piva é homenageado durante Prêmio Inovação Porto Alegre",
-   "data": "01/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Arcione Piva, sócio-fundador da Elevato e presidente do Sindilojas Porto Alegre, foi homenageado com a Comenda de Inovação 2026, durante a 4ª edição do Prêmio Inovação Porto Alegre. A honraria é destinada  a...",
-   "link": "http://www.revistaanamaco.com.br/arcione-piva-e-homenageado-durante-premio-inovacao-porto-alegre",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "03/12/2026"
+   "data": "04/12/2026"
   }
  },
  "mensais": {
