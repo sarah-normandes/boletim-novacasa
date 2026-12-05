@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "04/12/2026 14:35",
+ "atualizado_em": "04/12/2026 21:25",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,14 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Queda nas vendas amplia desafios da gestão de crédito no varejo de matcon",
+   "data": "04/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A retração nas vendas de matcon, combinada ao elevado endividamento das famílias, amplia os desafios para o varejo que utiliza crediário próprio, cartões private label e crédito direto ao consumidor como instrumentos...",
+   "link": "http://www.revistaanamaco.com.br/queda-nas-vendas-amplia-desafios-da-gestao-de-credito-no-varejo-de-matcon",
+   "aba": "demanda"
   },
   {
    "titulo": "Confiança recuou em todos os setores",
@@ -51,11 +59,11 @@ window.DADOS = {
    "aba": "demanda"
   },
   {
-   "titulo": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
+   "titulo": "Projeto CBIC Vícios Construtivos e Garantias Pós-Obra define prioridades para 2027",
    "data": "04/12/2026",
-   "fonte": "InfoMoney",
-   "resumo": "Volatilidade das carteiras disparou em novembro, mas especialistas veem oportunidades em fundos de papel e em lajes corporativas e galpões logísticos The post Analistas elegem 10 fundos imobiliários para investir até...",
-   "link": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
+   "fonte": "CBIC",
+   "resumo": "A defesa da segurança jurídica das empresas da construção civil e o enfrentamento da judicialização por supostos vícios construtivos estarão entre as prioridades do Projeto CBIC – Vícios Construtivos e Garantias...",
+   "link": "https://cbic.org.br/projeto-cbic-vicios-construtivos-e-garantias-pos-obra-define-prioridades-para-2027/",
    "aba": "demanda"
   },
   {
@@ -121,14 +129,6 @@ window.DADOS = {
    "resumo": "Dados do Departamento de Economia do SindusCon-SP mostram que, em novembro, o CUB da construção civil no Estado de São Paulo, nas obras não incluídas na desoneração da folha de pagamentos, registrou alta de 0,08%. O...",
    "link": "http://www.revistaanamaco.com.br/custos-sobem-menos3",
    "aba": "custos"
-  },
-  {
-   "titulo": "Tintas Iquine planta 400 mudas nativas da Mata Atlântica em Pernambuco",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Tintas Iquine realizou uma ação de reflorestamento com o plantio de 400 mudas nativas da Mata Atlântica em Jaboatão dos Guararapes (PE). A iniciativa integra a adesão da empresa ao Plantar Juntos, programa criado...",
-   "link": "http://www.revistaanamaco.com.br/tintas-iquine-planta-400-mudas-nativas-da-mata-atlantica-em-pernambuco",
-   "aba": "insumos"
   }
  ],
  "diarios": {
