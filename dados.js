@@ -1,14 +1,30 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "04/12/2026 21:25",
+ "atualizado_em": "05/12/2026 14:38",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "04/12/2026",
+   "data": "05/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Prêmio Ser Humano, da ABRH-SC, reconhece Programa da Condor",
+   "data": "05/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O programa “Evoluindo com a Gente”, criado e mantido pela Condor, que convida os colaboradores a serem protagonistas de suas carreiras, conquistou o 1º lugar, na modalidade Desenvolvimento, na 16ª edição do Prêmio...",
+   "link": "http://www.revistaanamaco.com.br/premio-ser-humano-da-abrh-sc-reconhece-programa-da-condor-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Absolar projeta retração de 34% no mercado solar no Brasil no ano que vem",
+   "data": "05/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Projeções inéditas da Absolar apontam que, em 2027, o País deve registrar nova queda no mercado solar em comparação com 2026. Com isso, o Brasil caminha para o terceiro ano consecutivo de retração, desde o recorde...",
+   "link": "http://www.revistaanamaco.com.br/absolar-projeta-retracao-de-34-no-mercado-solar-no-brasil-no-ano-que-vem--",
+   "aba": "geral"
   },
   {
    "titulo": "Queda nas vendas amplia desafios da gestão de crédito no varejo de matcon",
@@ -48,14 +64,6 @@ window.DADOS = {
    "fonte": "Anamaco",
    "resumo": "A venda de produtos irregulares pela internet terá novas regras de fiscalização. Assinado, em 17 de novembro, o Marco Regulatório da Fiscalização do Comércio Eletrônico reúne os procedimentos que orientarão a atuação...",
    "link": "http://www.revistaanamaco.com.br/inmetro-tem-novas-regras-para-combater-a-venda-de-itens-irregulares-pela-internet-",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Conheça o Império Imobiliário de Amancio Ortega, Bilionário da Zara e Maior Investidor do Ramo no Mundo",
-   "data": "04/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Desde 2001, Amancio Ortega já desembolsou US$ 25 bilhões para adquirir 216 propriedades em 13 países, vendendo apenas 10 delas O post Conheça o...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/amancio-ortega-imperio-imobiliario/",
    "aba": "demanda"
   },
   {
@@ -121,20 +129,12 @@ window.DADOS = {
    "resumo": "O governo federal publicou, nesta quarta-feira (2), em edição extra do Diário Oficial da União (DOU), o Decreto nº 13.194/2026, que altera a regulamentação da Contribuição Social sobre Bens e Serviços (CBS). A medida...",
    "link": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
    "aba": "custos"
-  },
-  {
-   "titulo": "Custos sobem menos",
-   "data": "02/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Dados do Departamento de Economia do SindusCon-SP mostram que, em novembro, o CUB da construção civil no Estado de São Paulo, nas obras não incluídas na desoneração da folha de pagamentos, registrou alta de 0,08%. O...",
-   "link": "http://www.revistaanamaco.com.br/custos-sobem-menos3",
-   "aba": "custos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "04/12/2026"
+   "data": "05/12/2026"
   }
  },
  "mensais": {
