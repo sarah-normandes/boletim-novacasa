@@ -1,14 +1,62 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "05/12/2026 20:40",
+ "atualizado_em": "07/12/2026 19:21",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "05/12/2026",
+   "data": "07/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Abilux e ApexBrasil querem ampliar a internacionalização do setor de iluminação",
+   "data": "07/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Abilux e a ApexBrasil formalizaram, em novembro, um aditivo ao convênio de cooperação técnica e financeira do projeto Lux Brasil, iniciativa que tem como objetivo ampliar a presença da indústria brasileira de...",
+   "link": "http://www.revistaanamaco.com.br/abilux-e-apexbrasil-querem-ampliar-a-internacionalizacao-do-setor-de-iluminacao-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Conserto de emergência aperta as contas de 23% das famílias de menor renda",
+   "data": "07/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Entre famílias brasileiras com renda de até R$ 3.242 por mês, 23,4% dizem que um reparo de emergência atrapalha o pagamento das contas do mês. Na classe AB, com renda a partir de R$ 8.106, a fatia é bem menor: 6,7%....",
+   "link": "http://www.revistaanamaco.com.br/conserto-de-emergencia-aperta-as-contas-de-23-das-familias-de-menor-renda--",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Confiança da construção é a mais baixa desde maio de 2020, apura pesquisa da CNI",
+   "data": "07/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Índice de Confiança do Empresário Industrial da construção, apurado pela Confederação Nacional da Indústria, caiu 7,7 pontos na passagem de outubro para novembro e chegou aos 41,3 pontos, distanciando-se ainda mais...",
+   "link": "http://www.revistaanamaco.com.br/confianca-da-construcao-e-a-mais-baixa-desde-maio-de-2020-apura-pesquisa-da-cni-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Segurança no trabalho é fator estratégico para produtividade e competitividade na construção",
+   "data": "07/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A proteção da vida e da integridade física dos trabalhadores é uma prioridade para a indústria da construção. Mais do que cumprir exigências legais, promover ambientes de trabalho saudáveis e organizados representa...",
+   "link": "https://cbic.org.br/seguranca-no-trabalho-e-fator-estrategico-para-produtividade-e-competitividade-na-construcao/",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Arauco reforça compromisso com a proteção de crianças e adolescentes",
+   "data": "06/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Reforçando seu compromisso com a proteção da infância e da adolescência, a Arauco passa a integrar o Movimento Violência Sexual Zero, iniciativa nacional que reúne empresas e organizações da sociedade civil em torno...",
+   "link": "http://www.revistaanamaco.com.br/arauco-reforca-compromisso-com-a-protecao-de-criancas-e-adolescentes",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Três escolas públicas conquistam 1º lugar no Prêmio Nacional Liga Steam",
+   "data": "06/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Três escolas públicas dos Estados de São Paulo, Pará e Bahia conquistaram o primeiro lugar nas três categorias do Prêmio Nacional Liga Steam2026, promovido pela Fundação ArcelorMittal. Os vencedores foram anunciados...",
+   "link": "http://www.revistaanamaco.com.br/tres-escolas-publicas-conquistam-1-lugar-no-premio-nacional-liga-steam-",
+   "aba": "geral"
   },
   {
    "titulo": "Prêmio Ser Humano, da ABRH-SC, reconhece Programa da Condor",
@@ -75,66 +123,22 @@ window.DADOS = {
    "aba": "demanda"
   },
   {
-   "titulo": "Apoiado pela Resicolor, projeto em penitenciária une ressocialização e capacitação",
-   "data": "03/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Por meio de uma parceria entre a Resicolor Tintas e a Secretaria de Estado de Justiça e Reintegração Social de Santa Catarina, 14 pessoas privadas de liberdade, na Penitenciária Sul, em Criciúma (SC), trabalham e se...",
-   "link": "http://www.revistaanamaco.com.br/apoiado-pela-resicolor-projeto-em-penitenciaria-une-ressocializacao-e-capacitacao-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Belgo Arames entre as empresas que mais promovem inovação aberta",
-   "data": "03/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Ranking 100 Open Startups 2026 aponta a Belgo Arames entre as empresas que mais promovem inovação aberta no Brasil. Pelo sexto ano consecutivo, a companhia figura entre as mais bem posicionadas da categoria...",
-   "link": "http://www.revistaanamaco.com.br/belgo-arames-entre-as-empresas-que-mais-promovem-inovacao-aberta",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Amanco Wavin e SOS Mata Atlântica vão monitorar a qualidade dos rios",
-   "data": "03/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Amanco Wavin firmou uma parceria com a SOS Mata Atlântica para apoiar um projeto de conservação dos recursos hídricos no Brasil, que mobiliza voluntários para acompanhamento da qualidade da água",
-   "link": "http://www.revistaanamaco.com.br/amanco-wavin-e-sos-mata-atlantica-vao-monitorar-a-qualidade-dos-rios-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "PIB da construção cresceu 2% no 3º trimestre",
-   "data": "03/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "De acordo com dados divulgados pelo IBGE, o PIB da construção cresceu 2% no 3º trimestre deste ano, na comparação com o 2º trimestre, na série com ajuste sazonal. O desempenho da construção contrastou com o da...",
-   "link": "http://www.revistaanamaco.com.br/pib-da-construcao-cresceu-2-no-3-trimestre",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Pauline Menegotti recebe Prêmio Mulher Empreendedora em SC",
-   "data": "03/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A trajetória de Pauline Menegotti Horn Cassou na indústria foi reconhecida durante a Sessão Solene de entrega do Prêmio Mulher Empreendedora, promovida pela Câmara Municipal de Jaraguá do Sul (SC). CEO do Grupo...",
-   "link": "http://www.revistaanamaco.com.br/pauline-menegotti-recebe-premio-mulher-empreendedora-em-sc",
-   "aba": "geral"
-  },
-  {
    "titulo": "CBIC discute soluções de funding para a habitação de interesse social",
    "data": "03/12/2026",
    "fonte": "CBIC",
    "resumo": "A reunião da Comissão de Habitação de Interesse Social da Câmara Brasileira da Indústria da Construção (CBIC) debateu, nesta quarta-feira (02), na sede da entidade, em Brasília, oportunidades e possibilidades de...",
    "link": "https://cbic.org.br/cbic-discute-solucoes-de-funding-para-a-habitacao-de-interesse-social/",
    "aba": "demanda"
-  },
-  {
-   "titulo": "Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário",
-   "data": "03/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O governo federal publicou, nesta quarta-feira (2), em edição extra do Diário Oficial da União (DOU), o Decreto nº 13.194/2026, que altera a regulamentação da Contribuição Social sobre Bens e Serviços (CBS). A medida...",
-   "link": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
-   "aba": "custos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "05/12/2026"
+   "data": "07/12/2026"
+  },
+  "igpm12": {
+   "valor": 1.7,
+   "data": "01/11/2026"
   }
  },
  "mensais": {
