@@ -1,14 +1,86 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "07/12/2026 19:21",
+ "atualizado_em": "08/12/2026 18:02",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "07/12/2026",
+   "data": "08/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Expectativas deterioradas",
+   "data": "08/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Índice de Confiança Empresarial, calculado pelo Instituto Brasileiro de Economia da Fundação Getulio Vargas,  recuou 1,9 ponto em novembro, para 86,7 pontos. Na métrica de médias móveis trimestrais, o índice segue...",
+   "link": "http://www.revistaanamaco.com.br/expectativas-deterioradas-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Menos propensão ao consumo",
+   "data": "08/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Intenção de Consumo das Famílias, apurada pela CNC, recuou 0,9% em novembro, na comparação ao mês anterior, já descontados os efeitos sazonais. Com a quarta queda mensal consecutiva, o indicador atingiu os 102,7...",
+   "link": "http://www.revistaanamaco.com.br/menos-propensao-ao-consumo-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Sil dará nome à Copa São Paulo de Futebol Júnior pelo segundo ano consecutivo",
+   "data": "08/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Sil Cabos Elétricos reafirma seu compromisso com o futebol de base brasileiro. Pela segunda vez, a empresa dará nome à Copa São Paulo de Futebol Júnior, que chega à sua 57ª edição em 2027, como Copinha Sil. O...",
+   "link": "http://www.revistaanamaco.com.br/sil-dara-nome-a-copa-sao-paulo-de-futebol-junior-pelo-segundo-ano-consecutivo-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Cade Aprova sem Restrições Venda da Csn Cimentos para Chinesa Huaxin",
+   "data": "08/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Siderúrgica vende a segunda maior produtora de cimento do Brasil à chinesa Huaxin por R$ 12,7 bilhões, em operação que busca reduzir o endividamento...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/cade-aprova-venda-csn-cimentos-huaxin/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Vendas no Varejo do Brasil Superam Expectativas em Outubro com Leve Alta",
+   "data": "08/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Avanço foi de 0,1% em relação ao mês anterior, apresentando alta de 1,7% ante o mesmo período de 2025 O post Vendas no Varejo do Brasil Superam...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/vendas-no-varejo-do-brasil-superam-expectativas-em-outubro-com-leve-alta/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "As Únicas Três Ações do Setor Imobiliário Que Sobem na Bolsa de Valores em 2026",
+   "data": "08/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Enquanto 21 empresas do ramo acumulam perdas em 2026 diante de juros altos e crédito mais caro, apenas JHSF, Adolpho Lindenberg e Rossi sustentam...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/acoes-setor-imobiliario-2026-jhsf/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "Guia Prático – Finanças Sustentáveis na Construção do Conceito Ao Investimento (2026)",
+   "data": "08/12/2026",
+   "fonte": "CBIC",
+   "resumo": "The post Guia Prático – Finanças Sustentáveis na Construção do Conceito Ao Investimento (2026) appeared first on CBIC – Câmara Brasileira da Industria da Construção .",
+   "link": "https://brasil.cbic.org.br/acervo-publicacao-guia-pratico-financas-sustentaveis-na-construcao-do-conceito-ao-investimento-2026#new_tab",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Após anúncio de medidas do governo federal, CBIC defende equilíbrio fiscal sem comprometer o crédito imobiliário",
+   "data": "08/12/2026",
+   "fonte": "CBIC",
+   "resumo": "O governo federal anunciou, nesta segunda-feira (7/12), uma nova rodada de medidas de ajuste fiscal para 2027, estimada em cerca de R$ 100 bilhões pela equipe econômica. O pacote complementa as medidas previstas na...",
+   "link": "https://cbic.org.br/apos-anuncio-de-medidas-do-governo-federal-cbic-defende-equilibrio-fiscal-sem-comprometer-o-credito-imobiliario/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Deu na mídia: Presidente da CBIC destaca desafios e perspectivas da construção civil para 2027 na Jovem Pan News",
+   "data": "08/12/2026",
+   "fonte": "CBIC",
+   "resumo": "O presidente da Câmara Brasileira da Indústria da Construção (CBIC), Eduardo Aroeira, foi entrevistado nesta terça-feira (8) pela Jovem Pan News e falou sobre as perspectivas para a construção civil em 2027. Os juros...",
+   "link": "https://cbic.org.br/presidente-da-cbic-destaca-desafios-e-perspectivas-da-construcao-civil-para-2027-na-jovem-pan-news/",
+   "aba": "custos"
   },
   {
    "titulo": "Abilux e ApexBrasil querem ampliar a internacionalização do setor de iluminação",
@@ -57,84 +129,12 @@ window.DADOS = {
    "resumo": "Três escolas públicas dos Estados de São Paulo, Pará e Bahia conquistaram o primeiro lugar nas três categorias do Prêmio Nacional Liga Steam2026, promovido pela Fundação ArcelorMittal. Os vencedores foram anunciados...",
    "link": "http://www.revistaanamaco.com.br/tres-escolas-publicas-conquistam-1-lugar-no-premio-nacional-liga-steam-",
    "aba": "geral"
-  },
-  {
-   "titulo": "Prêmio Ser Humano, da ABRH-SC, reconhece Programa da Condor",
-   "data": "05/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O programa “Evoluindo com a Gente”, criado e mantido pela Condor, que convida os colaboradores a serem protagonistas de suas carreiras, conquistou o 1º lugar, na modalidade Desenvolvimento, na 16ª edição do Prêmio...",
-   "link": "http://www.revistaanamaco.com.br/premio-ser-humano-da-abrh-sc-reconhece-programa-da-condor-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Absolar projeta retração de 34% no mercado solar no Brasil no ano que vem",
-   "data": "05/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Projeções inéditas da Absolar apontam que, em 2027, o País deve registrar nova queda no mercado solar em comparação com 2026. Com isso, o Brasil caminha para o terceiro ano consecutivo de retração, desde o recorde...",
-   "link": "http://www.revistaanamaco.com.br/absolar-projeta-retracao-de-34-no-mercado-solar-no-brasil-no-ano-que-vem--",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Queda nas vendas amplia desafios da gestão de crédito no varejo de matcon",
-   "data": "04/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A retração nas vendas de matcon, combinada ao elevado endividamento das famílias, amplia os desafios para o varejo que utiliza crediário próprio, cartões private label e crédito direto ao consumidor como instrumentos...",
-   "link": "http://www.revistaanamaco.com.br/queda-nas-vendas-amplia-desafios-da-gestao-de-credito-no-varejo-de-matcon",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Confiança recuou em todos os setores",
-   "data": "04/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Índice de Confiança do Empresário Industrial caiu nos 29 setores, nas cinco regiões brasileiras e entre todos os portes de empresas da indústria em novembro. É o que mostra levantamento divulgado pela Confederação...",
-   "link": "http://www.revistaanamaco.com.br/confianca-recuou-em-todos-os-setores-",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Pormade se despede de Daniel Zini, seu diretor de Inovação e Novos Negócios",
-   "data": "04/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Pormade comunicou, por meio de suas redes sociais, o falecimento de Daniel Zini, diretor de Inovação e Novos Negócios da empresa. Após um tratamento contra o câncer, o executivo faleceu, em Curitiba (PR), em 03 de...",
-   "link": "http://www.revistaanamaco.com.br/pormade-se-despede-de-daniel-zini-seu-diretor-de-inovacao-e-novos-negocios-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Construção tem pior outubro em 10 anos",
-   "data": "04/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "De acordo com dados da Sondagem Indústria da Construção, divulgada pela CNI em parceria com a CBIC, em outubro, o índice que mede a evolução da atividade da indústria da construção caiu 1,4 ponto, para 44,2, menor...",
-   "link": "http://www.revistaanamaco.com.br/construcao-tem-pior-outubro-em-10-anos-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Inmetro tem novas regras para combater a venda de itens irregulares pela internet",
-   "data": "04/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A venda de produtos irregulares pela internet terá novas regras de fiscalização. Assinado, em 17 de novembro, o Marco Regulatório da Fiscalização do Comércio Eletrônico reúne os procedimentos que orientarão a atuação...",
-   "link": "http://www.revistaanamaco.com.br/inmetro-tem-novas-regras-para-combater-a-venda-de-itens-irregulares-pela-internet-",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Projeto CBIC Vícios Construtivos e Garantias Pós-Obra define prioridades para 2027",
-   "data": "04/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A defesa da segurança jurídica das empresas da construção civil e o enfrentamento da judicialização por supostos vícios construtivos estarão entre as prioridades do Projeto CBIC – Vícios Construtivos e Garantias...",
-   "link": "https://cbic.org.br/projeto-cbic-vicios-construtivos-e-garantias-pos-obra-define-prioridades-para-2027/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "CBIC discute soluções de funding para a habitação de interesse social",
-   "data": "03/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A reunião da Comissão de Habitação de Interesse Social da Câmara Brasileira da Indústria da Construção (CBIC) debateu, nesta quarta-feira (02), na sede da entidade, em Brasília, oportunidades e possibilidades de...",
-   "link": "https://cbic.org.br/cbic-discute-solucoes-de-funding-para-a-habitacao-de-interesse-social/",
-   "aba": "demanda"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "07/12/2026"
+   "data": "08/12/2026"
   },
   "igpm12": {
    "valor": 1.7,
