@@ -1,14 +1,78 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "08/12/2026 18:02",
+ "atualizado_em": "09/12/2026 20:48",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "08/12/2026",
+   "data": "09/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "PIB da construção deve crescer 1,4% este ano",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Produto Interno Bruto da construção civil deverá crescer 1,4% em 2026, segundo projeção do SindusCon-SP e do FGV Ibre. A estimativa representa uma revisão para baixo em relação à previsão de 2,7% apresentada em...",
+   "link": "http://www.revistaanamaco.com.br/pib-da-construcao-deve-crescer-14-este-ano",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Fortlev consolida unidade de negócio e avança no setor de irrigação",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Fortlev avança no mercado do agronegócio por meio da Fortlev Irrigação. A marca que representa a consolidação da nova unidade de negócio já conta com um portfólio de mais de 200 produtos de tubos e conexões para...",
+   "link": "http://www.revistaanamaco.com.br/fortlev-consolida-unidade-de-negocio-e-avanca-no-setor-de-irrigacao-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Grupo Soares vai completar 60 anos em 2027 e apresenta modelo de sucessão familiar",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Completar seis décadas de atividade no Brasil, profissionalizar 100% da gestão e preparar a terceira geração de herdeiros para comandar um conglomerado de sete operações. Esse foi o eixo central do Soares Day,...",
+   "link": "http://www.revistaanamaco.com.br/grupo-soares-vai-completar-60-anos-em-2027-e-apresenta-modelo-de-sucessao-familiar-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Programa de aprendizagem da Stihl conquista Prêmio Top Ser Humano 2026",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Stihl consolidou seu Programa de Aprendizagem como uma das principais iniciativas de formação de talentos para a indústria. Voltado para jovens de 18 a 22 anos, o programa atua como uma estratégia estruturada de...",
+   "link": "http://www.revistaanamaco.com.br/programa-de-aprendizagem-da-stihl-conquista-premio-top-ser-humano-2026-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Michael Reins, da Obramax, será o convidado de hoje do Aspacer Connection",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Aspacer realiza hoje, 09 de dezembro, às 19h30, em sua sede em Santa Gertrudes (SP), mais uma edição do Aspacer Connection, encontro criado para aproximar lideranças do setor de análises e perspectivas sobre o...",
+   "link": "http://www.revistaanamaco.com.br/michael-reins-da-obramax-sera-o-convidado-de-hoje-do-aspacer-connection-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Juros seguem em 13,75% e CBIC avalia cenário restritivo para a construção",
+   "data": "09/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A manutenção da taxa Selic em 13,75% ao ano pelo Comitê de Política Monetária (Copom), na última reunião de 2026, que aconteceu nesta quarta (09), prolonga o cenário de juros elevados e prolonga um ambiente...",
+   "link": "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "MTE lança CANPAT Construção 2027 com previsão de fiscalizar mais de 6 mil canteiros",
+   "data": "09/12/2026",
+   "fonte": "CBIC",
+   "resumo": "O Ministério do Trabalho e Emprego (MTE) lançou, nesta terça-feira (8), o projeto CANPAT Construção 2027, iniciativa da Campanha Nacional de Prevenção de Acidentes do Trabalho (CANPAT) voltada ao fortalecimento da...",
+   "link": "https://cbic.org.br/mte-lanca-canpat-construcao-2027-com-previsao-de-fiscalizar-mais-de-6-mil-canteiros/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Seconci-Rio: Projeto Elas Constroem forma segunda turma e amplia oportunidades para mulheres na construção civil",
+   "data": "09/12/2026",
+   "fonte": "CBIC",
+   "resumo": "Cerimônia será realizada nesta sexta-feira, dia 11 de dezembro, no auditório do Seconci-Rio, na Praça da Bandeira Cerca de 20 mulheres participarão nesta sexta-feira, dia 11 de dezembro, às 10h, da cerimônia de...",
+   "link": "https://cbic.org.br/seconci-rio-projeto-elas-constroem-forma-segunda-turma-e-amplia-oportunidades-para-mulheres-na-construcao-civil/",
+   "aba": "geral"
   },
   {
    "titulo": "Expectativas deterioradas",
@@ -35,52 +99,12 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "Cade Aprova sem Restrições Venda da Csn Cimentos para Chinesa Huaxin",
-   "data": "08/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Siderúrgica vende a segunda maior produtora de cimento do Brasil à chinesa Huaxin por R$ 12,7 bilhões, em operação que busca reduzir o endividamento...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/cade-aprova-venda-csn-cimentos-huaxin/",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Vendas no Varejo do Brasil Superam Expectativas em Outubro com Leve Alta",
-   "data": "08/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Avanço foi de 0,1% em relação ao mês anterior, apresentando alta de 1,7% ante o mesmo período de 2025 O post Vendas no Varejo do Brasil Superam...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/vendas-no-varejo-do-brasil-superam-expectativas-em-outubro-com-leve-alta/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "As Únicas Três Ações do Setor Imobiliário Que Sobem na Bolsa de Valores em 2026",
-   "data": "08/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Enquanto 21 empresas do ramo acumulam perdas em 2026 diante de juros altos e crédito mais caro, apenas JHSF, Adolpho Lindenberg e Rossi sustentam...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/acoes-setor-imobiliario-2026-jhsf/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "Guia Prático – Finanças Sustentáveis na Construção do Conceito Ao Investimento (2026)",
+   "titulo": "CBIC conhece soluções tecnológicas no SENAI e debate formação de profissionais para a construção",
    "data": "08/12/2026",
    "fonte": "CBIC",
-   "resumo": "The post Guia Prático – Finanças Sustentáveis na Construção do Conceito Ao Investimento (2026) appeared first on CBIC – Câmara Brasileira da Industria da Construção .",
-   "link": "https://brasil.cbic.org.br/acervo-publicacao-guia-pratico-financas-sustentaveis-na-construcao-do-conceito-ao-investimento-2026#new_tab",
+   "resumo": "A falta de profissionais qualificados é um dos desafios na modernização da construção civil. Para discutir caminhos e tendências, a Câmara Brasileira da Indústria da Construção (CBIC), por meio da Comissão de...",
+   "link": "https://cbic.org.br/cbic-conhece-solucoes-tecnologicas-no-senai-e-debate-formacao-de-profissionais-para-a-construcao/",
    "aba": "geral"
-  },
-  {
-   "titulo": "Após anúncio de medidas do governo federal, CBIC defende equilíbrio fiscal sem comprometer o crédito imobiliário",
-   "data": "08/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O governo federal anunciou, nesta segunda-feira (7/12), uma nova rodada de medidas de ajuste fiscal para 2027, estimada em cerca de R$ 100 bilhões pela equipe econômica. O pacote complementa as medidas previstas na...",
-   "link": "https://cbic.org.br/apos-anuncio-de-medidas-do-governo-federal-cbic-defende-equilibrio-fiscal-sem-comprometer-o-credito-imobiliario/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Deu na mídia: Presidente da CBIC destaca desafios e perspectivas da construção civil para 2027 na Jovem Pan News",
-   "data": "08/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O presidente da Câmara Brasileira da Indústria da Construção (CBIC), Eduardo Aroeira, foi entrevistado nesta terça-feira (8) pela Jovem Pan News e falou sobre as perspectivas para a construção civil em 2027. Os juros...",
-   "link": "https://cbic.org.br/presidente-da-cbic-destaca-desafios-e-perspectivas-da-construcao-civil-para-2027-na-jovem-pan-news/",
-   "aba": "custos"
   },
   {
    "titulo": "Abilux e ApexBrasil querem ampliar a internacionalização do setor de iluminação",
@@ -105,36 +129,12 @@ window.DADOS = {
    "resumo": "O Índice de Confiança do Empresário Industrial da construção, apurado pela Confederação Nacional da Indústria, caiu 7,7 pontos na passagem de outubro para novembro e chegou aos 41,3 pontos, distanciando-se ainda mais...",
    "link": "http://www.revistaanamaco.com.br/confianca-da-construcao-e-a-mais-baixa-desde-maio-de-2020-apura-pesquisa-da-cni-",
    "aba": "demanda"
-  },
-  {
-   "titulo": "Segurança no trabalho é fator estratégico para produtividade e competitividade na construção",
-   "data": "07/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A proteção da vida e da integridade física dos trabalhadores é uma prioridade para a indústria da construção. Mais do que cumprir exigências legais, promover ambientes de trabalho saudáveis e organizados representa...",
-   "link": "https://cbic.org.br/seguranca-no-trabalho-e-fator-estrategico-para-produtividade-e-competitividade-na-construcao/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Arauco reforça compromisso com a proteção de crianças e adolescentes",
-   "data": "06/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Reforçando seu compromisso com a proteção da infância e da adolescência, a Arauco passa a integrar o Movimento Violência Sexual Zero, iniciativa nacional que reúne empresas e organizações da sociedade civil em torno...",
-   "link": "http://www.revistaanamaco.com.br/arauco-reforca-compromisso-com-a-protecao-de-criancas-e-adolescentes",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Três escolas públicas conquistam 1º lugar no Prêmio Nacional Liga Steam",
-   "data": "06/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Três escolas públicas dos Estados de São Paulo, Pará e Bahia conquistaram o primeiro lugar nas três categorias do Prêmio Nacional Liga Steam2026, promovido pela Fundação ArcelorMittal. Os vencedores foram anunciados...",
-   "link": "http://www.revistaanamaco.com.br/tres-escolas-publicas-conquistam-1-lugar-no-premio-nacional-liga-steam-",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "08/12/2026"
+   "data": "09/12/2026"
   },
   "igpm12": {
    "valor": 1.7,
