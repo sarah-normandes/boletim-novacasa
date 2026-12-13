@@ -1,14 +1,30 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "11/12/2026 23:01",
+ "atualizado_em": "12/12/2026 21:47",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "11/12/2026",
+   "data": "12/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Comércio abre mais de 100 mil vagas para o Natal, mas transição de escala preocupa",
+   "data": "12/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O varejo brasileiro deve contratar 103,3 mil trabalhadores temporários para atender ao fluxo de consumidores neste Natal, segundo levantamento divulgado pela CNC. Embora o volume represente uma porta de entrada para...",
+   "link": "http://www.revistaanamaco.com.br/comercio-abre-mais-de-100-mil-vagas-para-o-natal-mas-transicao-de-escala-preocupa",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Grupo Menegotti tem projeto reconhecido no Prêmio Ser Humano de Santa Catarina",
+   "data": "12/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Grupo Menegotti teve seu projeto “Movendo Pessoas, Construindo Futuro” reconhecido na 16ª edição do Prêmio Ser Humano, promovido pela Associação Brasileira de Recursos Humanos de Santa Catarina, na categoria Gestão...",
+   "link": "http://www.revistaanamaco.com.br/grupo-menegotti-tem-projeto-reconhecido-no-premio-ser-humano-de-santa-catarina-",
+   "aba": "geral"
   },
   {
    "titulo": "Natal deve movimentar R$ 82,9 bilhões no comércio",
@@ -32,30 +48,6 @@ window.DADOS = {
    "fonte": "Anamaco",
    "resumo": "A Coral promoveu, em parceria com a Azul Linhas Aéreas, uma experiência especial para reconhecer o trabalho de pintores que fazem a diferença no mercado brasileiro. Batizada de “O Voo dos Craques da Pintura”, a...",
    "link": "http://www.revistaanamaco.com.br/pintores-ganham-homenagem-a-bordo-do-ararinha-azul-em-acao-da-coral-e-azul-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Obra de Oscar Niemeyer Ganha Primeira Exposição na China e Revela Conexões com a Arquitetura do País",
-   "data": "11/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Mostra inédita em Pequim reúne desenhos, maquetes e instalações imersivas. Em entrevista à Forbes, o curador Flávio Carsalade explica como o legado...",
-   "link": "https://forbes.com.br/forbes-life/2026/12/obra-de-oscar-niemeyer-ganha-primeira-exposicao-na-china-e-revela-conexoes-com-a-arquitetura-do-pais/",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Checkmate Property Integra Mercado Imobiliário E Tecnologia Nos Estados Unidos",
-   "data": "11/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Liderada por Victor Queirós, a Checkmate Property projeta US$ 42 milhões em vendas e mira uma avaliação bilionária em cinco anos O post Checkmate...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/checkmate-property-integra-mercado-imobiliario-e-tecnologia-nos-estados-unidos/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Marko Roll-on Aposta Em Inovação Para Revolucionar A Construção Civil",
-   "data": "11/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com tecnologia própria e sistema patenteado de cobertura metálica, a Marko Roll-on investe em industrialização e sustentabilidade para ampliar sua...",
-   "link": "https://forbes.com.br/brand-voice/2026/12/marko-roll-on-aposta-em-inovacao-para-revolucionar-a-construcao-civil/",
    "aba": "geral"
   },
   {
@@ -129,12 +121,20 @@ window.DADOS = {
    "resumo": "O Produto Interno Bruto da construção civil deverá crescer 1,4% em 2026, segundo projeção do SindusCon-SP e do FGV Ibre. A estimativa representa uma revisão para baixo em relação à previsão de 2,7% apresentada em...",
    "link": "http://www.revistaanamaco.com.br/pib-da-construcao-deve-crescer-14-este-ano",
    "aba": "demanda"
+  },
+  {
+   "titulo": "Fortlev consolida unidade de negócio e avança no setor de irrigação",
+   "data": "09/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Fortlev avança no mercado do agronegócio por meio da Fortlev Irrigação. A marca que representa a consolidação da nova unidade de negócio já conta com um portfólio de mais de 200 produtos de tubos e conexões para...",
+   "link": "http://www.revistaanamaco.com.br/fortlev-consolida-unidade-de-negocio-e-avanca-no-setor-de-irrigacao-",
+   "aba": "insumos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "11/12/2026"
+   "data": "12/12/2026"
   },
   "ipca12": {
    "valor": 4.82,
