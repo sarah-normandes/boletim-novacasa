@@ -1,14 +1,62 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "12/12/2026 21:47",
+ "atualizado_em": "15/12/2026 02:57",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "12/12/2026",
+   "data": "15/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Prolata realiza ação para fortalecer a logística reversa de embalagens de aço",
+   "data": "14/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Prolata promoveu um webinar com gerentes de lojas de tintas e matcon parceiras para ampliar o engajamento desses profissionais na operação dos Pontos de Entrega Voluntária. A iniciativa abordou o papel do varejo no...",
+   "link": "http://www.revistaanamaco.com.br/prolata-realiza-acao-para-fortalecer-a-logistica-reversa-de-embalagens-de-aco--",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Bosch é reconhecida como uma das melhores empresas para trabalhar no Brasil",
+   "data": "14/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Bosch avançou em diferentes rankings do Great Place to Work em 2026. O reconhecimento tem como base a percepção dos colaboradores sobre aspectos como ambiente de trabalho, cultura organizacional e práticas de...",
+   "link": "http://www.revistaanamaco.com.br/bosch-e-reconhecida-como-uma-das-melhores-empresas-para-trabalhar-no-brasil-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Abramat revisa perspectiva de faturamento",
+   "data": "14/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Abramat revisou de 1,3% para 2,8% a projeção de queda do faturamento real do setor em 2026. A mudança ocorre diante da retração acumulada de 3,0% entre janeiro e novembro, apesar do crescimento de 2,5% registrado...",
+   "link": "http://www.revistaanamaco.com.br/abramat-revisa-perspectiva-de-faturamento",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Serasa Experian lança agente de IA que sugere estratégia de cobrança para PMEs",
+   "data": "14/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Para ajudar pequenas e médias empresas a identificar a estratégia mais adequada para recuperar uma dívida em atraso, a Serasa Experian lança seu primeiro agente de Inteligência Artificial para recomendação de...",
+   "link": "http://www.revistaanamaco.com.br/serasa-experian-lanca-agente-de-ia-que-sugere-estrategia-de-cobranca-para-pmes-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Leroy Merlin adota três mil smartphones para agilizar atendimento nas lojas",
+   "data": "13/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Leroy Merlin reduziu o uso de desktops em suas lojas e levou a operação comercial para smartphones por meio de um projeto de mobilidade corporativa desenvolvido em parceria com a Simpress",
+   "link": "http://www.revistaanamaco.com.br/leroy-merlin-adota-tres-mil-smartphones-para-agilizar-atendimento-nas-lojas",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Sob pressão, indústria processadora de aço acumula recuo de 11,3% em 2026",
+   "data": "13/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A indústria processadora de aço atravessa 2026 sob pressão de uma demanda doméstica mais fraca. Dados analisados por relatório periódico econômico da Abimetal-Sicetel mostram desaceleração da atividade que se...",
+   "link": "http://www.revistaanamaco.com.br/sob-pressao-industria-processadora-de-aco-acumula-recuo-de-113-em-2026-",
+   "aba": "insumos"
   },
   {
    "titulo": "Comércio abre mais de 100 mil vagas para o Natal, mas transição de escala preocupa",
@@ -51,51 +99,11 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "ABRAMAT e ANAMACO firmam parceria para fortalecer a indústria e o varejo de materiais de construção",
-   "data": "11/12/2026",
-   "fonte": "ABRAMAT",
-   "resumo": "Acordo de cooperação institucional estabelece agenda conjunta voltada à melhoria habitacional, qualidade dos produtos, inteligência de mercado e transformação digital. O post ABRAMAT e ANAMACO firmam parceria para...",
-   "link": "https://abramat.org.br/abramat-e-anamaco-firmam-parceria/",
-   "aba": "insumos"
-  },
-  {
    "titulo": "Andra Experience premia profissionais de arquitetura e design de interiores parceiros",
    "data": "10/12/2026",
    "fonte": "Anamaco",
    "resumo": "O Grupo Andra realizou, em 04 de dezembro, em São Paulo, o Andra Experience - Premiação 2026, encontro anual de reconhecimento voltado aos profissionais de arquitetura e design de interiores que mais se destacaram na...",
    "link": "http://www.revistaanamaco.com.br/andra-experience-premia-profissionais-de-arquitetura-e-design-de-interiores-parceiros--",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Casa do Construtor conquista oitavo reconhecimento internacional da ABF",
-   "data": "10/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Em um ano marcado pela abertura de novas operações na Argentina e pelo desenvolvimento de outros mercados na América Latina, a Casa do Construtor conquistou, pela oitava vez, o Certificado de Franquia Internacional,...",
-   "link": "http://www.revistaanamaco.com.br/casa-do-construtor-conquista-oitavo-reconhecimento-internacional-da-abf-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Prestes a fazer 100 anos, Aliança Metalúrgica instala o primeiro robô em sua fábrica",
-   "data": "10/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Aliança Metalúrgica vai celebrar, em 2027, 100 anos de atividades. O tradicional fabricante de reguladores para gás, fechaduras e ferragens está com novidades: acaba de instalar o primeiro robô de sua história na...",
-   "link": "http://www.revistaanamaco.com.br/prestes-a-fazer-100-anos-alianca-metalurgica-instala-o-primeiro-robo-em-sua-fabrica-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Blumenau Iluminação apresenta aplicativo dedicado aos eletricistas",
-   "data": "10/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Os eletricistas de todo o País têm, agora, uma forma inédita de estar mais perto da Blumenau Iluminação. A empresa lança, hoje, um aplicativo dedicado, exclusivamente, a esses profissionais. Chamado de Blumenau...",
-   "link": "http://www.revistaanamaco.com.br/blumenau-iluminacao-apresenta-aplicativo-dedicado-aos-eletricistas",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Resina da Hydronorth vai proteger a pista do campeão de skate Mineirinho",
-   "data": "10/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Por meio de uma parceria entre Sandro Dias, o Mineirinho, hexacampeão mundial de skate vertical, e a Hydronorth,  a pista de skate do atleta utilizou 792 litros de Resina Multiuso em sua construção. Localizado em...",
-   "link": "http://www.revistaanamaco.com.br/resina-da-hydronorth-vai-proteger-a-pista-do-campeao-de-skate-mineirinho",
    "aba": "insumos"
   },
   {
@@ -107,34 +115,26 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "ABRAMAT participa de programação sobre BIM e Construção Industrializada",
-   "data": "10/12/2026",
-   "fonte": "ABRAMAT",
-   "resumo": "O encontro reuniu representantes do governo e do setor produtivo para discutir iniciativas voltadas à modernização e à industrialização da construção civil brasileira O post ABRAMAT participa de programação sobre BIM...",
-   "link": "https://abramat.org.br/abramat-participa-de-programacao-sobre-bim-e-construcao-industrializada/",
-   "aba": "geral"
+   "titulo": "Juros seguem em 13,75% e CBIC avalia cenário restritivo para a construção",
+   "data": "09/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A manutenção da taxa Selic em 13,75% ao ano pelo Comitê de Política Monetária (Copom), na última reunião de 2026, que aconteceu nesta quarta (09), prolonga o cenário de juros elevados e prolonga um ambiente...",
+   "link": "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/",
+   "aba": "custos"
   },
   {
-   "titulo": "PIB da construção deve crescer 1,4% este ano",
+   "titulo": "MTE lança CANPAT Construção 2027 com previsão de fiscalizar mais de 6 mil canteiros",
    "data": "09/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Produto Interno Bruto da construção civil deverá crescer 1,4% em 2026, segundo projeção do SindusCon-SP e do FGV Ibre. A estimativa representa uma revisão para baixo em relação à previsão de 2,7% apresentada em...",
-   "link": "http://www.revistaanamaco.com.br/pib-da-construcao-deve-crescer-14-este-ano",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Fortlev consolida unidade de negócio e avança no setor de irrigação",
-   "data": "09/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Fortlev avança no mercado do agronegócio por meio da Fortlev Irrigação. A marca que representa a consolidação da nova unidade de negócio já conta com um portfólio de mais de 200 produtos de tubos e conexões para...",
-   "link": "http://www.revistaanamaco.com.br/fortlev-consolida-unidade-de-negocio-e-avanca-no-setor-de-irrigacao-",
+   "fonte": "CBIC",
+   "resumo": "O Ministério do Trabalho e Emprego (MTE) lançou, nesta terça-feira (8), o projeto CANPAT Construção 2027, iniciativa da Campanha Nacional de Prevenção de Acidentes do Trabalho (CANPAT) voltada ao fortalecimento da...",
+   "link": "https://cbic.org.br/mte-lanca-canpat-construcao-2027-com-previsao-de-fiscalizar-mais-de-6-mil-canteiros/",
    "aba": "insumos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "12/12/2026"
+   "data": "15/12/2026"
   },
   "ipca12": {
    "valor": 4.82,
