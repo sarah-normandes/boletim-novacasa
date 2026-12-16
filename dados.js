@@ -1,14 +1,54 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "15/12/2026 02:57",
+ "atualizado_em": "16/12/2026 01:00",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "15/12/2026",
+   "data": "16/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "27ª edição do Ranking de lojas começa a ser preparada",
+   "data": "15/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O ano de 2026 está chegando ao fim e a movimentação para a realização da 27ª edição da Pesquisa do Ranking Nacional das Lojas de Material de Construção está a todo vapor. Em breve, serão enviados os e-mails para as...",
+   "link": "http://www.revistaanamaco.com.br/27-edicao-do-ranking-de-lojas-comeca-a-ser-preparada",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Indústrias deverão reajustar preços",
+   "data": "15/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Levantamento inédito, realizado pela CNI, mostra que 68,2% das empresas industriais consultadas pretendem aumentar os preços de venda nos próximos três meses. A pesquisa aponta que 25% delas devem manter os preços,...",
+   "link": "http://www.revistaanamaco.com.br/industrias-deverao-reajustar-precos",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Busca por crédito cresceu 43% em outubro",
+   "data": "15/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A busca do brasileiro por crédito registrou crescimento de 43% em outubro em relação ao mesmo mês de 2025. O indicador, apurado pela CNDL e pelo SPC Brasil, aponta, ainda, que o volume de consultas realizadas pelo...",
+   "link": "http://www.revistaanamaco.com.br/busca-por-credito-cresceu-43-em-outubro-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Tramontina é uma das homenageadas no Prêmio Fornecedor do Ano da Aderj",
+   "data": "15/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Tramontina conquistou o Prêmio Fornecedor do Ano 2026, promovido pela Associação de Atacadistas e Distribuidores do Estado do Rio de Janeiro, na categoria Materiais Elétricos",
+   "link": "http://www.revistaanamaco.com.br/tramontina-e-uma-das-homenageadas-no-premio-fornecedor-do-ano-da-aderj-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "O Boticário Lança Parcelamento sem Cartão para Destravar Vendas no Varejo",
+   "data": "15/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Solução funciona como crediário digital e busca ampliar o acesso ao consumo; cartão de crédito está presente em 85,7% das famílias endividadas O...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/o-boticario-lanca-parcelamento-sem-cartao-lojas-fisicas/",
+   "aba": "demanda"
   },
   {
    "titulo": "Prolata realiza ação para fortalecer a logística reversa de embalagens de aço",
@@ -75,35 +115,11 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "Natal deve movimentar R$ 82,9 bilhões no comércio",
+   "titulo": "ABRAMAT e ANAMACO firmam parceria para fortalecer a indústria e o varejo de materiais de construção",
    "data": "11/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "De acordo com pesquisa realizada pela CNDL e pelo SPC Brasil, o Natal de 2026 deve movimentar, aproximadamente, R$ 82,9 bilhões na economia brasileira. Apesar do montante ser uma redução de R$ 2 bilhões em relação ao...",
-   "link": "http://www.revistaanamaco.com.br/natal-deve-movimentar-r-829-bilhoes-no-comercio-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Ganhos de eficiência na indústria podem injetar até US$ 385 bilhões na economia",
-   "data": "11/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O avanço na eficiência produtiva e a maior incorporação de tecnologias de ponta podem injetar até US$ 385,6 bilhões na indústria de transformação brasileira. É o que aponta o estudo Produtividade na Indústria,...",
-   "link": "http://www.revistaanamaco.com.br/ganhos-de-eficiencia-na-industria-podem-injetar-ate-us-385-bilhoes-na-economia",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Pintores ganham homenagem a bordo do Ararinha Azul em ação da Coral e Azul",
-   "data": "11/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Coral promoveu, em parceria com a Azul Linhas Aéreas, uma experiência especial para reconhecer o trabalho de pintores que fazem a diferença no mercado brasileiro. Batizada de “O Voo dos Craques da Pintura”, a...",
-   "link": "http://www.revistaanamaco.com.br/pintores-ganham-homenagem-a-bordo-do-ararinha-azul-em-acao-da-coral-e-azul-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Andra Experience premia profissionais de arquitetura e design de interiores parceiros",
-   "data": "10/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Grupo Andra realizou, em 04 de dezembro, em São Paulo, o Andra Experience - Premiação 2026, encontro anual de reconhecimento voltado aos profissionais de arquitetura e design de interiores que mais se destacaram na...",
-   "link": "http://www.revistaanamaco.com.br/andra-experience-premia-profissionais-de-arquitetura-e-design-de-interiores-parceiros--",
+   "fonte": "ABRAMAT",
+   "resumo": "Acordo de cooperação institucional estabelece agenda conjunta voltada à melhoria habitacional, qualidade dos produtos, inteligência de mercado e transformação digital. O post ABRAMAT e ANAMACO firmam parceria para...",
+   "link": "https://abramat.org.br/abramat-e-anamaco-firmam-parceria/",
    "aba": "insumos"
   },
   {
@@ -113,28 +129,12 @@ window.DADOS = {
    "resumo": "O acesso a recursos para empreendimentos sustentáveis, os desdobramentos da COP31 e a adaptação climática das cidades estiveram no centro das discussões da 4ª Reunião Ordinária de 2026 da Comissão de Meio Ambiente e...",
    "link": "https://cbic.org.br/cma-lanca-guia-de-financas-sustentaveis-e-debate-os-desafios-da-agenda-climatica-para-a-construcao/",
    "aba": "geral"
-  },
-  {
-   "titulo": "Juros seguem em 13,75% e CBIC avalia cenário restritivo para a construção",
-   "data": "09/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A manutenção da taxa Selic em 13,75% ao ano pelo Comitê de Política Monetária (Copom), na última reunião de 2026, que aconteceu nesta quarta (09), prolonga o cenário de juros elevados e prolonga um ambiente...",
-   "link": "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "MTE lança CANPAT Construção 2027 com previsão de fiscalizar mais de 6 mil canteiros",
-   "data": "09/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O Ministério do Trabalho e Emprego (MTE) lançou, nesta terça-feira (8), o projeto CANPAT Construção 2027, iniciativa da Campanha Nacional de Prevenção de Acidentes do Trabalho (CANPAT) voltada ao fortalecimento da...",
-   "link": "https://cbic.org.br/mte-lanca-canpat-construcao-2027-com-previsao-de-fiscalizar-mais-de-6-mil-canteiros/",
-   "aba": "insumos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "15/12/2026"
+   "data": "16/12/2026"
   },
   "ipca12": {
    "valor": 4.82,
