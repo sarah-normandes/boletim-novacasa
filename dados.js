@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "16/12/2026 01:00",
+ "atualizado_em": "16/12/2026 16:13",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,54 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Daaron e G2 Maison abrem loja conjunta na Alameda Gabriel Monteiro da Silva",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Alameda Gabriel Monteiro da Silva, um dos principais endereços de arquitetura e design da capital paulista acaba de receber um novo espaço dedicado a quem busca, em um mesmo lugar, soluções para projetos de alto...",
+   "link": "http://www.revistaanamaco.com.br/daaron-e-g2-maison-abrem-loja-conjunta-na-alameda-gabriel-monteiro-da-silva-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Matcon deve cair 0,88% em dezembro e fechar 2026 com queda de 1,88%",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Projeção do Ibevar-Fia Business School indica que o varejo restrito deve avançar apenas 0,71% em dezembro, na comparação com o mesmo mês do ano anterior. No varejo ampliado, que inclui veículos e material de...",
+   "link": "http://www.revistaanamaco.com.br/matcon-deve-cair-088-em-dezembro-e-fechar-2026-com-queda-de-188-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Link de pagamento autenticado da Cielo amplia as vendas da Fame",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Fame passou a aceitar cartão em sua operação B2B e a oferecer parcelamento a lojistas do Brasil e do exterior por meio do link de pagamento autenticado da Cielo. Com isso, o valor movimentado pelo canal foi...",
+   "link": "http://www.revistaanamaco.com.br/link-de-pagamento-autenticado-da-cielo-amplia-as-vendas-da-fame-1",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "ArcelorMittal conquista Prêmio Aberje na categoria Memória Organizacional",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Unidade Pecém da ArcelorMittal venceu a etapa nacional do Prêmio Aberje 2026, na categoria Memória Organizacional, com a campanha que celebra os 10 anos de operação da unidade. O case havia vencido a etapa regional...",
+   "link": "http://www.revistaanamaco.com.br/arcelormittal-conquista-premio-aberje-na-categoria-memoria-organizacional-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Juliana Zaponi é a nova líder de Inovação e de Tintas Decorativas da AkzoNobel",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A AkzoNobel anuncia a promoção de Juliana Zaponi ao cargo de Líder Global de Inovação e Marca de Tintas Decorativas. Na companhia desde agosto de 2021, a executiva ocupava, anteriormente, a posição de gerente de...",
+   "link": "http://www.revistaanamaco.com.br/juliana-zaponi-e-a-nova-lider-de-inovacao-e-de-tintas-decorativas-da-akzonobel",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Substitutivo ao PL da tokenização imobiliária acolhe propostas defendidas pela FNDI/CBIC",
+   "data": "16/12/2026",
+   "fonte": "CBIC",
+   "resumo": "O substitutivo ao Projeto de Lei nº 3.024/2026, que estabelece regras para a tokenização de direitos imobiliários, incorporou duas propostas apresentadas pelo Fórum Nacional de Desenvolvimento Imobiliário (FNDI), do...",
+   "link": "https://cbic.org.br/substitutivo-ao-pl-da-tokenizacao-imobiliaria-acolhe-propostas-defendidas-pela-fndi-cbic/",
+   "aba": "demanda"
   },
   {
    "titulo": "27ª edição do Ranking de lojas começa a ser preparada",
@@ -43,14 +91,6 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "O Boticário Lança Parcelamento sem Cartão para Destravar Vendas no Varejo",
-   "data": "15/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Solução funciona como crediário digital e busca ampliar o acesso ao consumo; cartão de crédito está presente em 85,7% das famílias endividadas O...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/o-boticario-lanca-parcelamento-sem-cartao-lojas-fisicas/",
-   "aba": "demanda"
-  },
-  {
    "titulo": "Prolata realiza ação para fortalecer a logística reversa de embalagens de aço",
    "data": "14/12/2026",
    "fonte": "Anamaco",
@@ -73,46 +113,6 @@ window.DADOS = {
    "resumo": "A Abramat revisou de 1,3% para 2,8% a projeção de queda do faturamento real do setor em 2026. A mudança ocorre diante da retração acumulada de 3,0% entre janeiro e novembro, apesar do crescimento de 2,5% registrado...",
    "link": "http://www.revistaanamaco.com.br/abramat-revisa-perspectiva-de-faturamento",
    "aba": "insumos"
-  },
-  {
-   "titulo": "Serasa Experian lança agente de IA que sugere estratégia de cobrança para PMEs",
-   "data": "14/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Para ajudar pequenas e médias empresas a identificar a estratégia mais adequada para recuperar uma dívida em atraso, a Serasa Experian lança seu primeiro agente de Inteligência Artificial para recomendação de...",
-   "link": "http://www.revistaanamaco.com.br/serasa-experian-lanca-agente-de-ia-que-sugere-estrategia-de-cobranca-para-pmes-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Leroy Merlin adota três mil smartphones para agilizar atendimento nas lojas",
-   "data": "13/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Leroy Merlin reduziu o uso de desktops em suas lojas e levou a operação comercial para smartphones por meio de um projeto de mobilidade corporativa desenvolvido em parceria com a Simpress",
-   "link": "http://www.revistaanamaco.com.br/leroy-merlin-adota-tres-mil-smartphones-para-agilizar-atendimento-nas-lojas",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Sob pressão, indústria processadora de aço acumula recuo de 11,3% em 2026",
-   "data": "13/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A indústria processadora de aço atravessa 2026 sob pressão de uma demanda doméstica mais fraca. Dados analisados por relatório periódico econômico da Abimetal-Sicetel mostram desaceleração da atividade que se...",
-   "link": "http://www.revistaanamaco.com.br/sob-pressao-industria-processadora-de-aco-acumula-recuo-de-113-em-2026-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Comércio abre mais de 100 mil vagas para o Natal, mas transição de escala preocupa",
-   "data": "12/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O varejo brasileiro deve contratar 103,3 mil trabalhadores temporários para atender ao fluxo de consumidores neste Natal, segundo levantamento divulgado pela CNC. Embora o volume represente uma porta de entrada para...",
-   "link": "http://www.revistaanamaco.com.br/comercio-abre-mais-de-100-mil-vagas-para-o-natal-mas-transicao-de-escala-preocupa",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Grupo Menegotti tem projeto reconhecido no Prêmio Ser Humano de Santa Catarina",
-   "data": "12/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Grupo Menegotti teve seu projeto “Movendo Pessoas, Construindo Futuro” reconhecido na 16ª edição do Prêmio Ser Humano, promovido pela Associação Brasileira de Recursos Humanos de Santa Catarina, na categoria Gestão...",
-   "link": "http://www.revistaanamaco.com.br/grupo-menegotti-tem-projeto-reconhecido-no-premio-ser-humano-de-santa-catarina-",
-   "aba": "geral"
   },
   {
    "titulo": "ABRAMAT e ANAMACO firmam parceria para fortalecer a indústria e o varejo de materiais de construção",
