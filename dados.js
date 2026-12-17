@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "17/12/2026 12:31",
+ "atualizado_em": "17/12/2026 18:39",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,22 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Gerdau conquista prêmio com case de Gêmeos Digitais de Coprodutos",
+   "data": "17/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Gerdau conquistou a categoria Sustentabilidade em Processos no Prêmio Eco 2026, promovido pela Câmara Americana de Comércio para o Brasil, com seu case “Gêmeos Digitais de Coprodutos”, implementado na unidade de...",
+   "link": "http://www.revistaanamaco.com.br/gerdau-conquista-premio-com-case-de-gemeos-digitais-de-coprodutos-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Desempenho menor em novembro",
+   "data": "17/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A indústria brasileira de cimento comercializou 5,3 milhões de toneladas em novembro, o que representa uma queda de 4,4% em relação ao mesmo mês de 2025, segundo o SNIC. No acumulado do ano, as vendas somaram 62...",
+   "link": "http://www.revistaanamaco.com.br/desempenho-menor-em-novembro",
+   "aba": "insumos"
   },
   {
    "titulo": "Arauco lança programa que vai beneficiar 150 famílias de pequenos  agricultores",
@@ -35,12 +51,44 @@ window.DADOS = {
    "aba": "geral"
   },
   {
+   "titulo": "De Vendedor de Peixes a Bilionário: Manny Villar Construiu um Império e Agora Enfrenta Sua Maior Prova",
+   "data": "17/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com fortuna estimada em US$ 2,2 bi, fundador da Vista Land ergueu um conglomerado imobiliário e projeta uma cidade de 3.500 hectares nas Filipinas,...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/de-vendedor-de-peixes-a-bilionario-manny-villar-construiu-um-imperio-e-agora-enfrenta-sua-maior-prova/",
+   "aba": "demanda"
+  },
+  {
    "titulo": "Exposição “Miragem” Reforça o Papel do Nordeste na Construção do Imaginário Brasileiro",
    "data": "17/12/2026",
    "fonte": "Forbes",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Em João Pessoa (PB) até 15 de janeiro, a mostra traz a obra do artista Bruno Faria, “Precisa-se do Nordeste” O post Exposição “Miragem” Reforça o...",
    "link": "https://forbes.com.br/forbes-life/2026/12/exposicao-miragem-reforca-o-papel-do-nordeste-na-construcao-do-imaginario-brasileiro/",
    "aba": "demanda"
+  },
+  {
+   "titulo": "MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento",
+   "data": "17/12/2026",
+   "fonte": "InfoMoney",
+   "resumo": "Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil The post MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento appeared first on...",
+   "link": "https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV",
+   "data": "17/12/2026",
+   "fonte": "InfoMoney",
+   "resumo": "Conselho aprovou redução de juros e ampliação de limites de financiamento do MCMV The post DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
+   "data": "17/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A adaptação das empresas da construção civil à Reforma Tributária terá mudanças importantes em 2027. Em audiência pública na Câmara dos Deputados, nesta quarta-feira (16), o secretário especial da Receita Federal,...",
+   "link": "https://cbic.org.br/receita-detalha-regras-de-transicao-da-reforma-tributaria-para-a-construcao-civil/",
+   "aba": "custos"
   },
   {
    "titulo": "Obramax abre loja no Rio de Janeiro e alcança a marca de 20 unidades no Brasil",
@@ -81,54 +129,6 @@ window.DADOS = {
    "resumo": "A Unidade Pecém da ArcelorMittal venceu a etapa nacional do Prêmio Aberje 2026, na categoria Memória Organizacional, com a campanha que celebra os 10 anos de operação da unidade. O case havia vencido a etapa regional...",
    "link": "http://www.revistaanamaco.com.br/arcelormittal-conquista-premio-aberje-na-categoria-memoria-organizacional-",
    "aba": "geral"
-  },
-  {
-   "titulo": "Juliana Zaponi é a nova líder de Inovação e de Tintas Decorativas da AkzoNobel",
-   "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A AkzoNobel anuncia a promoção de Juliana Zaponi ao cargo de Líder Global de Inovação e Marca de Tintas Decorativas. Na companhia desde agosto de 2021, a executiva ocupava, anteriormente, a posição de gerente de...",
-   "link": "http://www.revistaanamaco.com.br/juliana-zaponi-e-a-nova-lider-de-inovacao-e-de-tintas-decorativas-da-akzonobel",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
-   "data": "16/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A Câmara Brasileira da Indústria da Construção (CBIC) realizou, nesta quarta-feira (16), uma reunião virtual do Grupo Técnico do Custo Unitário Básico (CUB) para discutir os impactos da redução da jornada de trabalho...",
-   "link": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "Substitutivo ao PL da tokenização imobiliária acolhe propostas defendidas pela FNDI/CBIC",
-   "data": "16/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O substitutivo ao Projeto de Lei nº 3.024/2026, que estabelece regras para a tokenização de direitos imobiliários, incorporou duas propostas apresentadas pelo Fórum Nacional de Desenvolvimento Imobiliário (FNDI), do...",
-   "link": "https://cbic.org.br/substitutivo-ao-pl-da-tokenizacao-imobiliaria-acolhe-propostas-defendidas-pela-fndi-cbic/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "27ª edição do Ranking de lojas começa a ser preparada",
-   "data": "15/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O ano de 2026 está chegando ao fim e a movimentação para a realização da 27ª edição da Pesquisa do Ranking Nacional das Lojas de Material de Construção está a todo vapor. Em janeiro, serão enviados os e-mails para as...",
-   "link": "http://www.revistaanamaco.com.br/27-edicao-do-ranking-de-lojas-comeca-a-ser-preparada",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Indústrias deverão reajustar preços",
-   "data": "15/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Levantamento inédito, realizado pela CNI, mostra que 68,2% das empresas industriais consultadas pretendem aumentar os preços de venda nos próximos três meses. A pesquisa aponta que 25% delas devem manter os preços,...",
-   "link": "http://www.revistaanamaco.com.br/industrias-deverao-reajustar-precos",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Busca por crédito cresceu 43% em outubro",
-   "data": "15/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A busca do brasileiro por crédito registrou crescimento de 43% em outubro em relação ao mesmo mês de 2025. O indicador, apurado pela CNDL e pelo SPC Brasil, aponta, ainda, que o volume de consultas realizadas pelo...",
-   "link": "http://www.revistaanamaco.com.br/busca-por-credito-cresceu-43-em-outubro-",
-   "aba": "insumos"
   }
  ],
  "diarios": {
