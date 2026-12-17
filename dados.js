@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "16/12/2026 16:13",
+ "atualizado_em": "16/12/2026 22:39",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -11,12 +11,12 @@ window.DADOS = {
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
-   "titulo": "Daaron e G2 Maison abrem loja conjunta na Alameda Gabriel Monteiro da Silva",
+   "titulo": "Obramax abre loja no Rio de Janeiro e alcança a marca de 20 unidades no Brasil",
    "data": "16/12/2026",
    "fonte": "Anamaco",
-   "resumo": "A Alameda Gabriel Monteiro da Silva, um dos principais endereços de arquitetura e design da capital paulista acaba de receber um novo espaço dedicado a quem busca, em um mesmo lugar, soluções para projetos de alto...",
-   "link": "http://www.revistaanamaco.com.br/daaron-e-g2-maison-abrem-loja-conjunta-na-alameda-gabriel-monteiro-da-silva-",
-   "aba": "insumos"
+   "resumo": "A Obramax abriu, nesta quarta-feira (16 de dezembro), uma loja em Campo Grande, na zona Oeste do Rio de Janeiro. Com essa inauguração - a sétima unidade da companhia no Estado - a Rede  alcança 20 lojas em operação...",
+   "link": "http://www.revistaanamaco.com.br/obramax-abre-loja-no-rio-de-janeiro-e-alcanca-a-marca-de-20-unidades-no-brasil",
+   "aba": "demanda"
   },
   {
    "titulo": "Matcon deve cair 0,88% em dezembro e fechar 2026 com queda de 1,88%",
@@ -49,6 +49,22 @@ window.DADOS = {
    "resumo": "A AkzoNobel anuncia a promoção de Juliana Zaponi ao cargo de Líder Global de Inovação e Marca de Tintas Decorativas. Na companhia desde agosto de 2021, a executiva ocupava, anteriormente, a posição de gerente de...",
    "link": "http://www.revistaanamaco.com.br/juliana-zaponi-e-a-nova-lider-de-inovacao-e-de-tintas-decorativas-da-akzonobel",
    "aba": "insumos"
+  },
+  {
+   "titulo": "Daaron e G2 Maison, juntas, na Alameda Gabriel Monteiro da Silva",
+   "data": "16/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Alameda Gabriel Monteiro da Silva, um dos principais endereços de arquitetura e design da capital paulista acaba de receber um novo espaço dedicado a quem busca, em um mesmo lugar, soluções para projetos de alto...",
+   "link": "http://www.revistaanamaco.com.br/daaron-e-g2-maison-juntas-na-alameda-gabriel-monteiro-da-silva-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
+   "data": "16/12/2026",
+   "fonte": "CBIC",
+   "resumo": "A Câmara Brasileira da Indústria da Construção (CBIC) realizou, nesta quarta-feira (16), uma reunião virtual do Grupo Técnico do Custo Unitário Básico (CUB) para discutir os impactos da redução da jornada de trabalho...",
+   "link": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
+   "aba": "custos"
   },
   {
    "titulo": "Substitutivo ao PL da tokenização imobiliária acolhe propostas defendidas pela FNDI/CBIC",
@@ -107,28 +123,12 @@ window.DADOS = {
    "aba": "insumos"
   },
   {
-   "titulo": "Abramat revisa perspectiva de faturamento",
-   "data": "14/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Abramat revisou de 1,3% para 2,8% a projeção de queda do faturamento real do setor em 2026. A mudança ocorre diante da retração acumulada de 3,0% entre janeiro e novembro, apesar do crescimento de 2,5% registrado...",
-   "link": "http://www.revistaanamaco.com.br/abramat-revisa-perspectiva-de-faturamento",
-   "aba": "insumos"
-  },
-  {
    "titulo": "ABRAMAT e ANAMACO firmam parceria para fortalecer a indústria e o varejo de materiais de construção",
    "data": "11/12/2026",
    "fonte": "ABRAMAT",
    "resumo": "Acordo de cooperação institucional estabelece agenda conjunta voltada à melhoria habitacional, qualidade dos produtos, inteligência de mercado e transformação digital. O post ABRAMAT e ANAMACO firmam parceria para...",
    "link": "https://abramat.org.br/abramat-e-anamaco-firmam-parceria/",
    "aba": "insumos"
-  },
-  {
-   "titulo": "CMA lança guia de finanças sustentáveis e debate os desafios da agenda climática para a construção",
-   "data": "10/12/2026",
-   "fonte": "CBIC",
-   "resumo": "O acesso a recursos para empreendimentos sustentáveis, os desdobramentos da COP31 e a adaptação climática das cidades estiveram no centro das discussões da 4ª Reunião Ordinária de 2026 da Comissão de Meio Ambiente e...",
-   "link": "https://cbic.org.br/cma-lanca-guia-de-financas-sustentaveis-e-debate-os-desafios-da-agenda-climatica-para-a-construcao/",
-   "aba": "geral"
   }
  ],
  "diarios": {
