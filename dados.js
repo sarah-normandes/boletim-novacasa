@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "18/12/2026 12:30",
+ "atualizado_em": "18/12/2026 18:28",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,22 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Varejo de matcon se adaptando à escala 5x2",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Com a entrada em vigor da escala 5x2, em 16 de dezembro, acabaram-se as discussões e as empresas precisaram agir. Pouco mais de 36 horas após começar a valer a Emenda Constitucional nº 141/2026, a Revista Anamaco...",
+   "link": "http://www.revistaanamaco.com.br/varejo-de-matcon-se-adaptando-a-escala-5x2",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Emprego industrial atinge menor nível em dois anos",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O emprego na indústria de transformação caiu 0,5% em outubro em relação a setembro, atingindo seu menor nível desde julho de 2024. É o que mostram os Indicadores Industriais, divulgados pela CNI. Trata-se da terceira...",
+   "link": "http://www.revistaanamaco.com.br/emprego-industrial-atinge-menor-nivel-em-dois-anos--",
+   "aba": "demanda"
   },
   {
    "titulo": "Inadimplência pode chegar a 9,28% em fevereiro",
@@ -43,12 +59,12 @@ window.DADOS = {
    "aba": "insumos"
   },
   {
-   "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+   "titulo": "De Renner a Estrela, CEOs do Varejo Cobram Governo sobre Taxa das Blusinhas",
    "data": "18/12/2026",
-   "fonte": "MoneyTimes",
-   "resumo": "As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA e o Santander. Pelas contas dos dois bancos, os juros menores...",
-   "link": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
-   "aba": "custos"
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Executivos da Renner, Riachuelo, Petz e Estrela querem conhecer os efeitos da isenção sobre a economia brasileira após alta de 75% nas remessas...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/renner-riachuelo-petz-estrela-governo-taxa-das-blusinhas/",
+   "aba": "demanda"
   },
   {
    "titulo": "Gerdau conquista prêmio com case de Gêmeos Digitais de Coprodutos",
@@ -99,14 +115,6 @@ window.DADOS = {
    "aba": "geral"
   },
   {
-   "titulo": "De Vendedor de Peixes a Bilionário: Manny Villar Construiu um Império e Agora Enfrenta Sua Maior Prova",
-   "data": "17/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com fortuna estimada em US$ 2,2 bi, fundador da Vista Land ergueu um conglomerado imobiliário e projeta uma cidade de 3.500 hectares nas Filipinas,...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/de-vendedor-de-peixes-a-bilionario-manny-villar-construiu-um-imperio-e-agora-enfrenta-sua-maior-prova/",
-   "aba": "demanda"
-  },
-  {
    "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
    "data": "17/12/2026",
    "fonte": "CBIC",
@@ -115,20 +123,12 @@ window.DADOS = {
    "aba": "custos"
   },
   {
-   "titulo": "Obramax abre loja no Rio de Janeiro e alcança a marca de 20 unidades no Brasil",
+   "titulo": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
    "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Obramax abriu, nesta quarta-feira (16 de dezembro), uma loja em Campo Grande, na zona Oeste do Rio de Janeiro. Com essa inauguração - a sétima unidade da companhia no Estado - a Rede  alcança 20 lojas em operação...",
-   "link": "http://www.revistaanamaco.com.br/obramax-abre-loja-no-rio-de-janeiro-e-alcanca-a-marca-de-20-unidades-no-brasil",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Daaron e G2 Maison, juntas, na Alameda Gabriel Monteiro da Silva",
-   "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Alameda Gabriel Monteiro da Silva, um dos principais endereços de arquitetura e design da capital paulista acaba de receber um novo espaço dedicado a quem busca, em um mesmo lugar, soluções para projetos de alto...",
-   "link": "http://www.revistaanamaco.com.br/daaron-e-g2-maison-juntas-na-alameda-gabriel-monteiro-da-silva-",
-   "aba": "insumos"
+   "fonte": "CBIC",
+   "resumo": "A Câmara Brasileira da Indústria da Construção (CBIC) realizou, nesta quarta-feira (16), uma reunião virtual do Grupo Técnico do Custo Unitário Básico (CUB) para discutir os impactos da redução da jornada de trabalho...",
+   "link": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
+   "aba": "custos"
   }
  ],
  "diarios": {
