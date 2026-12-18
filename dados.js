@@ -1,14 +1,54 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "17/12/2026 18:39",
+ "atualizado_em": "18/12/2026 12:30",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "17/12/2026",
+   "data": "18/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Inadimplência pode chegar a 9,28% em fevereiro",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A inadimplência das famílias brasileiras deve continuar em trajetória de alta nos próximos meses e pode chegar a 9,28% em fevereiro de 2027, no cenário mais adverso, segundo projeção do Ibevar Fia Business School",
+   "link": "http://www.revistaanamaco.com.br/inadimplencia-pode-chegar-a-928-em-fevereiro--",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Telhanorte recebe o Prêmio Reclame AQUI em duas categorias",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Telhanorte foi vencedora do Prêmio Reclame AQUI 2026 pelo quarto ano consecutivo. A marca levou o troféu em duas categorias: Casa e Construção - E-commerce, com sua loja on-line, e Casa e Construção - Varejo, com...",
+   "link": "http://www.revistaanamaco.com.br/telhanorte-recebe-o-premio-reclame-aqui-em-duas-categorias",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "MarGirius completa 77 anos com plano de crescimento até 2032 e expansão na AL",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A MarGirius completa, neste mês de dezembro, 77 anos de operações e marca a data com um vídeo institucional, que reforça o posicionamento “Mais que elétrica. Humana”, e com um plano de crescimento traçado até 2032",
+   "link": "http://www.revistaanamaco.com.br/margirius-completa-77-anos-com-plano-de-crescimento-ate-2032-e-expansao-na-al-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Índice de conformidade das argamassas avançou e atingiu 89% em outubro",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "De acordo com dados do Sinaprocim, o índice de conformidade das argamassas avançou, em outubro, e atingiu 89%. Apesar da melhora, o descumprimento de normas técnicas em matcon continua sendo motivo de preocupação no...",
+   "link": "http://www.revistaanamaco.com.br/indice-de-conformidade-das-argamassas-avancou-e-atingiu-89-em-outubro",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+   "data": "18/12/2026",
+   "fonte": "MoneyTimes",
+   "resumo": "As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA e o Santander. Pelas contas dos dois bancos, os juros menores...",
+   "link": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
+   "aba": "custos"
   },
   {
    "titulo": "Gerdau conquista prêmio com case de Gêmeos Digitais de Coprodutos",
@@ -51,36 +91,20 @@ window.DADOS = {
    "aba": "geral"
   },
   {
+   "titulo": "Vedacit apoia etapa Verão do Circuito das Estações no próximo domingo",
+   "data": "17/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Vedacit é uma das apoiadoras da etapa Verão do Circuito das Estações, corrida que será realizada no próximo domingo, 20 de dezembro, na Praça Charles Miller, no Pacaembu, na capital paulista. Com percursos de 5 km...",
+   "link": "http://www.revistaanamaco.com.br/vedacit-apoia-etapa-verao-do-circuito-das-estacoes-no-proximo-domingo",
+   "aba": "geral"
+  },
+  {
    "titulo": "De Vendedor de Peixes a Bilionário: Manny Villar Construiu um Império e Agora Enfrenta Sua Maior Prova",
    "data": "17/12/2026",
    "fonte": "Forbes",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com fortuna estimada em US$ 2,2 bi, fundador da Vista Land ergueu um conglomerado imobiliário e projeta uma cidade de 3.500 hectares nas Filipinas,...",
    "link": "https://forbes.com.br/forbes-money/2026/12/de-vendedor-de-peixes-a-bilionario-manny-villar-construiu-um-imperio-e-agora-enfrenta-sua-maior-prova/",
    "aba": "demanda"
-  },
-  {
-   "titulo": "Exposição “Miragem” Reforça o Papel do Nordeste na Construção do Imaginário Brasileiro",
-   "data": "17/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Em João Pessoa (PB) até 15 de janeiro, a mostra traz a obra do artista Bruno Faria, “Precisa-se do Nordeste” O post Exposição “Miragem” Reforça o...",
-   "link": "https://forbes.com.br/forbes-life/2026/12/exposicao-miragem-reforca-o-papel-do-nordeste-na-construcao-do-imaginario-brasileiro/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento",
-   "data": "17/12/2026",
-   "fonte": "InfoMoney",
-   "resumo": "Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil The post MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento appeared first on...",
-   "link": "https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV",
-   "data": "17/12/2026",
-   "fonte": "InfoMoney",
-   "resumo": "Conselho aprovou redução de juros e ampliação de limites de financiamento do MCMV The post DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
-   "aba": "custos"
   },
   {
    "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
@@ -105,36 +129,12 @@ window.DADOS = {
    "resumo": "A Alameda Gabriel Monteiro da Silva, um dos principais endereços de arquitetura e design da capital paulista acaba de receber um novo espaço dedicado a quem busca, em um mesmo lugar, soluções para projetos de alto...",
    "link": "http://www.revistaanamaco.com.br/daaron-e-g2-maison-juntas-na-alameda-gabriel-monteiro-da-silva-",
    "aba": "insumos"
-  },
-  {
-   "titulo": "Matcon deve cair 0,88% em dezembro e fechar 2026 com queda de 1,88%",
-   "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Projeção do Ibevar-Fia Business School indica que o varejo restrito deve avançar apenas 0,71% em dezembro, na comparação com o mesmo mês do ano anterior. No varejo ampliado, que inclui veículos e material de...",
-   "link": "http://www.revistaanamaco.com.br/matcon-deve-cair-088-em-dezembro-e-fechar-2026-com-queda-de-188-",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Link de pagamento autenticado da Cielo amplia as vendas da Fame",
-   "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Fame passou a aceitar cartão em sua operação B2B e a oferecer parcelamento a lojistas do Brasil e do exterior por meio do link de pagamento autenticado da Cielo. Com isso, o valor movimentado pelo canal foi...",
-   "link": "http://www.revistaanamaco.com.br/link-de-pagamento-autenticado-da-cielo-amplia-as-vendas-da-fame-1",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "ArcelorMittal conquista Prêmio Aberje na categoria Memória Organizacional",
-   "data": "16/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Unidade Pecém da ArcelorMittal venceu a etapa nacional do Prêmio Aberje 2026, na categoria Memória Organizacional, com a campanha que celebra os 10 anos de operação da unidade. O case havia vencido a etapa regional...",
-   "link": "http://www.revistaanamaco.com.br/arcelormittal-conquista-premio-aberje-na-categoria-memoria-organizacional-",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "17/12/2026"
+   "data": "18/12/2026"
   },
   "ipca12": {
    "valor": 4.82,
