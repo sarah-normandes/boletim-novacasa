@@ -1,30 +1,14 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "19/12/2026 20:40",
+ "atualizado_em": "21/12/2026 15:28",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "19/12/2026",
+   "data": "21/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
-  {
-   "titulo": "Fim da escala 6×1 põe conta bilionária na mesa do varejo às vésperas do Natal",
-   "data": "19/12/2026",
-   "fonte": "MoneyTimes",
-   "resumo": "As festas de fim de ano são para o varejo o que o Carnaval é para as escolas de samba: meses de preparação para poucas semanas decisivas. Neste ano, porém, as grandes redes terão de ajustar o passo em plena avenida....",
-   "link": "https://www.moneytimes.com.br/fim-da-escala-6x1-poe-conta-bilionaria-na-mesa-do-varejo-as-vesperas-do-natal/",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "De Renner a Estrela, CEOs do Varejo Cobram Governo sobre Taxa das Blusinhas",
-   "data": "18/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Executivos da Renner, Riachuelo, Petz e Estrela querem conhecer os efeitos da isenção sobre a economia brasileira após alta de 75% nas remessas...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/renner-riachuelo-petz-estrela-governo-taxa-das-blusinhas/",
-   "aba": "demanda"
   },
   {
    "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
@@ -46,15 +30,7 @@ window.DADOS = {
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "19/12/2026"
-  },
-  "ipca12": {
-   "valor": 4.82,
-   "data": "01/11/2026"
-  },
-  "igpm12": {
-   "valor": 1.7,
-   "data": "01/11/2026"
+   "data": "21/12/2026"
   }
  },
  "mensais": {
