@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "22/12/2026 13:23",
+ "atualizado_em": "22/12/2026 19:39",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -35,14 +35,6 @@ window.DADOS = {
    "aba": "insumos"
   },
   {
-   "titulo": "ArcelorMittal fornece aço para Casa do Papai Noel em SC construída em Light Steel Frame",
-   "data": "22/12/2026",
-   "fonte": "O Empreiteiro",
-   "resumo": "Com foco nas etapas finais da cadeia do aço e em soluções sustentáveis através do seu produto, a ArcelorMittal tem expandido a produção em suas unidades industriais em Santa Catarina e no… O post ArcelorMittal...",
-   "link": "https://revistaoe.com.br/arcelormittal-fornece-aco-para-casa-do-papai-noel-em-sc-construida-em-light-steel-frame/",
-   "aba": "insumos"
-  },
-  {
    "titulo": "Qual cimento usar em cada etapa da obra: guia rápido pela norma vigente",
    "data": "22/12/2026",
    "fonte": "Cimento",
@@ -73,14 +65,6 @@ window.DADOS = {
    "resumo": "Não existe um preço único do saco de cimento no Brasil. O valor muda por região, tipo, marca, quantidade e frete. Entenda os fatores que formam o preço, veja a referência fiscal mais recente e saiba como comparar...",
    "link": "https://cimento.org/quanto-custa-o-saco-de-cimento-por-que-nao-existe-um-preco-unico-no-brasil/",
    "aba": "insumos"
-  },
-  {
-   "titulo": "Fundo imobiliário desembola R$ 288 milhões por torre corporativa em São Paulo; veja detalhes",
-   "data": "22/12/2026",
-   "fonte": "MoneyTimes",
-   "resumo": "O fundo imobiliário Patria Escritórios (HGRE11) concluiu a aquisição de 100% da Torre D do complexo Rochaverá Corporate Towers, localizado na zona sul de São Paulo, por R$ 287,9 milhões, mostra fato relevante...",
-   "link": "https://www.moneytimes.com.br/fundo-imobiliario-desembola-r-288-milhoes-por-torre-corporativa-em-sao-paulo-veja-detalhes-igdl/",
-   "aba": "demanda"
   },
   {
    "titulo": "Leroy Merlin tem alta em vendas em novembro e avança no digital",
@@ -129,6 +113,22 @@ window.DADOS = {
    "resumo": "As compras e comemorações de fim de ano podem comprometer o orçamento de milhões de consumidores e ampliar o cenário de inadimplência no País. De acordo com pesquisa realizada pela CNDL e pelo SPC Brasil, em parceria...",
    "link": "http://www.revistaanamaco.com.br/compras-de-natal-podem-levar-163-milhoes-de-brasileiros-a-inadimplencia",
    "aba": "geral"
+  },
+  {
+   "titulo": "Kohler transforma loja de Brasília em Studio e amplia aposta na experiência",
+   "data": "19/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Kohler anuncia a transformação da sua loja de Brasília em um Studio Kohler, o formato de loja-conceito da marca. Com uma estrutura ampliada e ambientes que permitem conhecer melhor os produtos, a unidade...",
+   "link": "http://www.revistaanamaco.com.br/kohler-transforma-loja-de-brasilia-em-studio-e-amplia-aposta-na-experiencia-",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Varejo de matcon se adaptando à escala 5x2",
+   "data": "18/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "Com a entrada em vigor da escala 5x2, em 16 de dezembro, acabaram-se as discussões e as empresas precisaram agir. Pouco mais de 36 horas após começar a valer a Emenda Constitucional nº 141/2026, a Revista Anamaco...",
+   "link": "http://www.revistaanamaco.com.br/varejo-de-matcon-se-adaptando-a-escala-5x2",
+   "aba": "insumos"
   }
  ],
  "diarios": {
