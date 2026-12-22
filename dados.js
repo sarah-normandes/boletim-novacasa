@@ -1,14 +1,86 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "21/12/2026 23:29",
+ "atualizado_em": "22/12/2026 13:23",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "21/12/2026",
+   "data": "22/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Percepção sobre o grau de proteção social",
+   "data": "22/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A 18ª edição dos Indicadores de Qualidade do Trabalho, da Sondagem de Mercado de Trabalho, do FGV Ibre, aborda o tema da proteção social. O quesito desse tema perguntou para cada trabalhador a percepção deles sobre o...",
+   "link": "http://www.revistaanamaco.com.br/percepcao-sobre-o-grau-de-protecao-social",
+   "aba": "geral"
+  },
+  {
+   "titulo": "Indústria completou dois anos de pessimismo",
+   "data": "22/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "O Índice de Confiança do Empresário Industrial subiu dois pontos em dezembro, fechando o ano em 42,2 pontos. Apesar da alta, a indústria completa dois anos de pessimismo, informa levantamento divulgado pela...",
+   "link": "http://www.revistaanamaco.com.br/industria-completou-dois-anos-de-pessimismo-",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "ArcelorMittal vence prêmio com projetos de economia circular e impacto social",
+   "data": "22/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A ArcelorMittal foi um dos destaques da 4ª edição do Prêmio ESG, promovido pela Associação Brasileira de ESG®. Ao todo, a companhia conquistou três troféus ao integrar práticas de economia circular na produção de aço...",
+   "link": "http://www.revistaanamaco.com.br/arcelormittal-vence-premio-com-projetos-de-economia-circular-e-impacto-social-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "ArcelorMittal fornece aço para Casa do Papai Noel em SC construída em Light Steel Frame",
+   "data": "22/12/2026",
+   "fonte": "O Empreiteiro",
+   "resumo": "Com foco nas etapas finais da cadeia do aço e em soluções sustentáveis através do seu produto, a ArcelorMittal tem expandido a produção em suas unidades industriais em Santa Catarina e no… O post ArcelorMittal...",
+   "link": "https://revistaoe.com.br/arcelormittal-fornece-aco-para-casa-do-papai-noel-em-sc-construida-em-light-steel-frame/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Qual cimento usar em cada etapa da obra: guia rápido pela norma vigente",
+   "data": "22/12/2026",
+   "fonte": "Cimento",
+   "resumo": "CP II, CP III, CP IV ou CP V-ARI? Cada tipo de cimento tem aplicação própria, da fundação ao reboco. Este guia rápido, alinhado à ABNT NBR 16697, ajuda a escolher sem desperdício e sem risco para a obra. O post Qual...",
+   "link": "https://cimento.org/qual-cimento-usar-em-cada-etapa-da-obra-guia-rapido-pela-norma-vigente/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Minha Casa, Minha Vida libera 9.499 novas moradias e sustenta a demanda por cimento",
+   "data": "22/12/2026",
+   "fonte": "Cimento",
+   "resumo": "O Ministério das Cidades publicou em 21 de dezembro de 2026 portarias com 9.499 novas moradias do Minha Casa, Minha Vida aptas para contratação em 18 estados. O programa já soma 2,9 milhões de moradias contratadas e...",
+   "link": "https://cimento.org/minha-casa-minha-vida-libera-9-499-novas-moradias-e-sustenta-a-demanda-por-cimento/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Cimento no mundo em 2026: China encolhe, Índia cresce e consumo global cai pelo quinto ano",
+   "data": "22/12/2026",
+   "fonte": "Cimento",
+   "resumo": "Estimativas da International Cement Review indicam consumo chinês de 1.505 milhões de toneladas em 2026, queda de 10,8%, enquanto a Índia cresce 9,4%, para 526 milhões. O mundo deve usar menos cimento pelo quinto ano...",
+   "link": "https://cimento.org/cimento-no-mundo-em-2026-china-encolhe-india-cresce-e-consumo-global-cai-pelo-quinto-ano/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Quanto custa o saco de cimento? Por que não existe um preço único no Brasil",
+   "data": "22/12/2026",
+   "fonte": "Cimento",
+   "resumo": "Não existe um preço único do saco de cimento no Brasil. O valor muda por região, tipo, marca, quantidade e frete. Entenda os fatores que formam o preço, veja a referência fiscal mais recente e saiba como comparar...",
+   "link": "https://cimento.org/quanto-custa-o-saco-de-cimento-por-que-nao-existe-um-preco-unico-no-brasil/",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "Fundo imobiliário desembola R$ 288 milhões por torre corporativa em São Paulo; veja detalhes",
+   "data": "22/12/2026",
+   "fonte": "MoneyTimes",
+   "resumo": "O fundo imobiliário Patria Escritórios (HGRE11) concluiu a aquisição de 100% da Torre D do complexo Rochaverá Corporate Towers, localizado na zona sul de São Paulo, por R$ 287,9 milhões, mostra fato relevante...",
+   "link": "https://www.moneytimes.com.br/fundo-imobiliario-desembola-r-288-milhoes-por-torre-corporativa-em-sao-paulo-veja-detalhes-igdl/",
+   "aba": "demanda"
   },
   {
    "titulo": "Leroy Merlin tem alta em vendas em novembro e avança no digital",
@@ -57,76 +129,12 @@ window.DADOS = {
    "resumo": "As compras e comemorações de fim de ano podem comprometer o orçamento de milhões de consumidores e ampliar o cenário de inadimplência no País. De acordo com pesquisa realizada pela CNDL e pelo SPC Brasil, em parceria...",
    "link": "http://www.revistaanamaco.com.br/compras-de-natal-podem-levar-163-milhoes-de-brasileiros-a-inadimplencia",
    "aba": "geral"
-  },
-  {
-   "titulo": "Kohler transforma loja de Brasília em Studio e amplia aposta na experiência",
-   "data": "19/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Kohler anuncia a transformação da sua loja de Brasília em um Studio Kohler, o formato de loja-conceito da marca. Com uma estrutura ampliada e ambientes que permitem conhecer melhor os produtos, a unidade...",
-   "link": "http://www.revistaanamaco.com.br/kohler-transforma-loja-de-brasilia-em-studio-e-amplia-aposta-na-experiencia-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Varejo de matcon se adaptando à escala 5x2",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Com a entrada em vigor da escala 5x2, em 16 de dezembro, acabaram-se as discussões e as empresas precisaram agir. Pouco mais de 36 horas após começar a valer a Emenda Constitucional nº 141/2026, a Revista Anamaco...",
-   "link": "http://www.revistaanamaco.com.br/varejo-de-matcon-se-adaptando-a-escala-5x2",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Emprego industrial atinge menor nível em dois anos",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O emprego na indústria de transformação caiu 0,5% em outubro em relação a setembro, atingindo seu menor nível desde julho de 2024. É o que mostram os Indicadores Industriais, divulgados pela CNI. Trata-se da terceira...",
-   "link": "http://www.revistaanamaco.com.br/emprego-industrial-atinge-menor-nivel-em-dois-anos--",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "Inadimplência pode chegar a 9,28% em fevereiro",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A inadimplência das famílias brasileiras deve continuar em trajetória de alta nos próximos meses e pode chegar a 9,28% em fevereiro de 2027, no cenário mais adverso, segundo projeção do Ibevar Fia Business School",
-   "link": "http://www.revistaanamaco.com.br/inadimplencia-pode-chegar-a-928-em-fevereiro--",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Telhanorte recebe o Prêmio Reclame AQUI em duas categorias",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Telhanorte foi vencedora do Prêmio Reclame AQUI 2026 pelo quarto ano consecutivo. A marca levou o troféu em duas categorias: Casa e Construção - E-commerce, com sua loja on-line, e Casa e Construção - Varejo, com...",
-   "link": "http://www.revistaanamaco.com.br/telhanorte-recebe-o-premio-reclame-aqui-em-duas-categorias",
-   "aba": "demanda"
-  },
-  {
-   "titulo": "MarGirius completa 77 anos com plano de crescimento até 2032 e expansão na AL",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A MarGirius completa, neste mês de dezembro, 77 anos de operações e marca a data com um vídeo institucional, que reforça o posicionamento “Mais que elétrica. Humana”, e com um plano de crescimento traçado até 2032",
-   "link": "http://www.revistaanamaco.com.br/margirius-completa-77-anos-com-plano-de-crescimento-ate-2032-e-expansao-na-al-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
-   "data": "17/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A adaptação das empresas da construção civil à Reforma Tributária terá mudanças importantes em 2027. Em audiência pública na Câmara dos Deputados, nesta quarta-feira (16), o secretário especial da Receita Federal,...",
-   "link": "https://cbic.org.br/receita-detalha-regras-de-transicao-da-reforma-tributaria-para-a-construcao-civil/",
-   "aba": "custos"
-  },
-  {
-   "titulo": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
-   "data": "16/12/2026",
-   "fonte": "CBIC",
-   "resumo": "A Câmara Brasileira da Indústria da Construção (CBIC) realizou, nesta quarta-feira (16), uma reunião virtual do Grupo Técnico do Custo Unitário Básico (CUB) para discutir os impactos da redução da jornada de trabalho...",
-   "link": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
-   "aba": "custos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "21/12/2026"
+   "data": "22/12/2026"
   }
  },
  "mensais": {
