@@ -1,7 +1,15 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "23/12/2026 13:11",
+ "atualizado_em": "23/12/2026 19:27",
  "manchetes": [
+  {
+   "titulo": "Selic mantida em 13,75% ao ano",
+   "data": "23/12/2026",
+   "fonte": "Banco Central",
+   "aba": "custos",
+   "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
+   "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
   {
    "titulo": "Varejo Paulista Deve Perder R$ 109 Bilhões em 2026, Aponta FecomercioSP",
    "data": "23/12/2026",
@@ -40,6 +48,14 @@ window.DADOS = {
    "fonte": "Anamaco",
    "resumo": "A ArcelorMittal foi um dos destaques da 4ª edição do Prêmio ESG, promovido pela Associação Brasileira de ESG®. Ao todo, a companhia conquistou três troféus ao integrar práticas de economia circular na produção de aço...",
    "link": "http://www.revistaanamaco.com.br/arcelormittal-vence-premio-com-projetos-de-economia-circular-e-impacto-social-",
+   "aba": "insumos"
+  },
+  {
+   "titulo": "ArcelorMittal fornece aço para Casa do Papai Noel em SC construída em Light Steel Frame",
+   "data": "22/12/2026",
+   "fonte": "O Empreiteiro",
+   "resumo": "Com foco nas etapas finais da cadeia do aço e em soluções sustentáveis através do seu produto, a ArcelorMittal tem expandido a produção em suas unidades industriais em Santa Catarina e no… O post ArcelorMittal...",
+   "link": "https://revistaoe.com.br/arcelormittal-fornece-aco-para-casa-do-papai-noel-em-sc-construida-em-light-steel-frame/",
    "aba": "insumos"
   },
   {
@@ -113,28 +129,12 @@ window.DADOS = {
    "resumo": "A Saint-Gobain assinou um acordo para a aquisição da Tecnosil, empresa brasileira especializada em sílica ativa, aditivos para concreto e soluções para reparo e proteção de estruturas. A negociação visa reforçar a...",
    "link": "http://www.revistaanamaco.com.br/saint-gobain-vai-reforcar-sua-plataforma-de-quimicos-para-construcao-no-brasil-",
    "aba": "geral"
-  },
-  {
-   "titulo": "Compras de Natal podem levar 16,3 milhões de brasileiros à inadimplência",
-   "data": "19/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "As compras e comemorações de fim de ano podem comprometer o orçamento de milhões de consumidores e ampliar o cenário de inadimplência no País. De acordo com pesquisa realizada pela CNDL e pelo SPC Brasil, em parceria...",
-   "link": "http://www.revistaanamaco.com.br/compras-de-natal-podem-levar-163-milhoes-de-brasileiros-a-inadimplencia",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Kohler transforma loja de Brasília em Studio e amplia aposta na experiência",
-   "data": "19/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Kohler anuncia a transformação da sua loja de Brasília em um Studio Kohler, o formato de loja-conceito da marca. Com uma estrutura ampliada e ambientes que permitem conhecer melhor os produtos, a unidade...",
-   "link": "http://www.revistaanamaco.com.br/kohler-transforma-loja-de-brasilia-em-studio-e-amplia-aposta-na-experiencia-",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "22/12/2026"
+   "data": "23/12/2026"
   }
  },
  "mensais": {
