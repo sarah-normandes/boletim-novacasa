@@ -1,14 +1,22 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "22/12/2026 19:39",
+ "atualizado_em": "23/12/2026 13:11",
  "manchetes": [
   {
-   "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "22/12/2026",
-   "fonte": "Banco Central",
-   "aba": "custos",
-   "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
-   "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+   "titulo": "Varejo Paulista Deve Perder R$ 109 Bilhões em 2026, Aponta FecomercioSP",
+   "data": "23/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Endividamento das famílias e juros elevados pressionam o consumo, e oito dos nove segmentos analisados pela instituição devem encerrar o ano no...",
+   "link": "https://forbes.com.br/forbes-money/2026/12/varejo-paulista-perdas-2026/",
+   "aba": "custos"
+  },
+  {
+   "titulo": "Quem É Tom Tao, Executivo Preso por Fraude Imobiliária de R$ 2,4 Bilhões em Nova York",
+   "data": "23/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Denúncia federal detalha esquema que teria operado entre 2015 e 2022 na Fifth Avenue, na 57th Street e no The Centrale; pena pode ultrapassar 50...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/tom-tao-fraude-imobiliaria-manhattan/",
+   "aba": "demanda"
   },
   {
    "titulo": "Percepção sobre o grau de proteção social",
@@ -121,14 +129,6 @@ window.DADOS = {
    "resumo": "A Kohler anuncia a transformação da sua loja de Brasília em um Studio Kohler, o formato de loja-conceito da marca. Com uma estrutura ampliada e ambientes que permitem conhecer melhor os produtos, a unidade...",
    "link": "http://www.revistaanamaco.com.br/kohler-transforma-loja-de-brasilia-em-studio-e-amplia-aposta-na-experiencia-",
    "aba": "geral"
-  },
-  {
-   "titulo": "Varejo de matcon se adaptando à escala 5x2",
-   "data": "18/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Com a entrada em vigor da escala 5x2, em 16 de dezembro, acabaram-se as discussões e as empresas precisaram agir. Pouco mais de 36 horas após começar a valer a Emenda Constitucional nº 141/2026, a Revista Anamaco...",
-   "link": "http://www.revistaanamaco.com.br/varejo-de-matcon-se-adaptando-a-escala-5x2",
-   "aba": "insumos"
   }
  ],
  "diarios": {
