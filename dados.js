@@ -1,30 +1,30 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "23/12/2026 19:27",
+ "atualizado_em": "24/12/2026 13:01",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "23/12/2026",
+   "data": "24/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
-   "titulo": "Varejo Paulista Deve Perder R$ 109 Bilhões em 2026, Aponta FecomercioSP",
-   "data": "23/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Endividamento das famílias e juros elevados pressionam o consumo, e oito dos nove segmentos analisados pela instituição devem encerrar o ano no...",
-   "link": "https://forbes.com.br/forbes-money/2026/12/varejo-paulista-perdas-2026/",
-   "aba": "custos"
+   "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
+   "data": "24/12/2026",
+   "fonte": "PlásticoNews",
+   "resumo": "Receita Federal e CGIBS dispensaram temporariamente a habilitação adicional de IBS e CBS para beneficiários do drawback suspensão. Veja o que muda na comparação entre uma resina importada para venda no Brasil e um...",
+   "link": "https://plasticonews.org/drawback-e-resina-importada-o-que-muda-para-quem-exporta-embalagens/",
+   "aba": "insumos"
   },
   {
-   "titulo": "Quem É Tom Tao, Executivo Preso por Fraude Imobiliária de R$ 2,4 Bilhões em Nova York",
-   "data": "23/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Denúncia federal detalha esquema que teria operado entre 2015 e 2022 na Fifth Avenue, na 57th Street e no The Centrale; pena pode ultrapassar 50...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/tom-tao-fraude-imobiliaria-manhattan/",
-   "aba": "demanda"
+   "titulo": "IBS e CBS: o prazo maior não adia o imposto da resina importada",
+   "data": "24/12/2026",
+   "fonte": "PlásticoNews",
+   "resumo": "A extensão dos prazos de IBS e CBS em 2027 não vale para importações de bens materiais. Veja onde entra o antidumping do PE e como distinguir desembolso e crédito na cotação.",
+   "link": "https://plasticonews.org/ibs-e-cbs-o-prazo-maior-nao-adia-o-imposto-da-resina-importada/",
+   "aba": "insumos"
   },
   {
    "titulo": "Percepção sobre o grau de proteção social",
@@ -134,7 +134,7 @@ window.DADOS = {
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "23/12/2026"
+   "data": "24/12/2026"
   }
  },
  "mensais": {
