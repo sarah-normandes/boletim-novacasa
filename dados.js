@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "24/12/2026 13:01",
+ "atualizado_em": "24/12/2026 19:23",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
