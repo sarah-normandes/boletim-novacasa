@@ -1,14 +1,30 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "24/12/2026 19:23",
+ "atualizado_em": "25/12/2026 13:09",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "24/12/2026",
+   "data": "25/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Agentes de Compras com IA Já Chegaram, e o Impacto no Varejo Está Só Começando",
+   "data": "25/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com agentes capazes de navegar, finalizar pedidos e comprar produtos espalhados pela internet, varejistas buscam formas de proteger a relação direta...",
+   "link": "https://forbes.com.br/forbes-tech/2026/12/agentes-de-compras-com-ia-ja-chegaram-e-o-impacto-no-varejo-esta-so-comecando/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
+   "data": "25/12/2026",
+   "fonte": "MoneyTimes",
+   "resumo": "A Braskem (BRKM5) informou ao mercado que o Comitê-Executivo de Gestão (Gecex) aprovou a aplicação integral dos direitos antidumping sobre as importações de resinas de polietileno dos Estados Unidos e do Canadá até...",
+   "link": "https://www.moneytimes.com.br/braskem-brkm5-gecex-aprova-aplicacao-integral-de-direitos-antidumping-sobre-resinas-dos-eua-e-canada-lmrs/",
+   "aba": "insumos"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
@@ -113,28 +129,12 @@ window.DADOS = {
    "resumo": "A Blumenau Iluminação é uma das empresas reconhecidas pelo Prêmio Ser Humano, realizado pela Associação Brasileira de Recursos Humanos Seccional Santa Catarina. A premiação valoriza empresas que contribuem para a...",
    "link": "http://www.revistaanamaco.com.br/projeto-colonial-da-blumenau-iluminacao-vence-premio-ser-humano-",
    "aba": "geral"
-  },
-  {
-   "titulo": "ApexBrasil subsidia até 90% da participação de marcas brasileiras em feira na Rússia",
-   "data": "20/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "Fabricantes brasileiros de móveis, iluminação, revestimentos e decoração podem expor na MosBuild 2027 com subsídio de até 90% da ApexBrasil. Considerada a maior feira de construção e interiores da Rússia e da...",
-   "link": "http://www.revistaanamaco.com.br/apexbrasil-subsidia-ate-90-da-participacao-de-marcas-brasileiras-em-feira-na-russia-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Saint-Gobain vai reforçar sua plataforma de químicos para construção no Brasil",
-   "data": "20/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Saint-Gobain assinou um acordo para a aquisição da Tecnosil, empresa brasileira especializada em sílica ativa, aditivos para concreto e soluções para reparo e proteção de estruturas. A negociação visa reforçar a...",
-   "link": "http://www.revistaanamaco.com.br/saint-gobain-vai-reforcar-sua-plataforma-de-quimicos-para-construcao-no-brasil-",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "24/12/2026"
+   "data": "25/12/2026"
   }
  },
  "mensais": {
