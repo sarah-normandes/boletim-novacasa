@@ -1,14 +1,22 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "25/12/2026 19:21",
+ "atualizado_em": "26/12/2026 12:26",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "25/12/2026",
+   "data": "26/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "O Maior Parque Temático do Mundo Inteiramente Construído com Gelo e Neve",
+   "data": "26/12/2026",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A atração, que ocupa 1,25 milhão de metros quadrados, reúne castelos iluminados, palácios imponentes, tobogãs espetaculares e um novo reino...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/parque-gelo-harbin-frozen/",
+   "aba": "geral"
   },
   {
    "titulo": "Agentes de Compras com IA Já Chegaram, e o Impacto no Varejo Está Só Começando",
@@ -17,22 +25,6 @@ window.DADOS = {
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com agentes capazes de navegar, finalizar pedidos e comprar produtos espalhados pela internet, varejistas buscam formas de proteger a relação direta...",
    "link": "https://forbes.com.br/forbes-tech/2026/12/agentes-de-compras-com-ia-ja-chegaram-e-o-impacto-no-varejo-esta-so-comecando/",
    "aba": "demanda"
-  },
-  {
-   "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
-   "data": "25/12/2026",
-   "fonte": "InfoMoney",
-   "resumo": "Medida sobre o carvão antracitoso entra em vigor em janeiro de 2027, atinge Peru e China e prevê tratamento diferenciado para outros parceiros comerciais The post Novo tarifaço de Trump mira a cadeia produtiva do...",
-   "link": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
-   "data": "25/12/2026",
-   "fonte": "MoneyTimes",
-   "resumo": "A Braskem (BRKM5) informou ao mercado que o Comitê-Executivo de Gestão (Gecex) aprovou a aplicação integral dos direitos antidumping sobre as importações de resinas de polietileno dos Estados Unidos e do Canadá até...",
-   "link": "https://www.moneytimes.com.br/braskem-brkm5-gecex-aprova-aplicacao-integral-de-direitos-antidumping-sobre-resinas-dos-eua-e-canada-lmrs/",
-   "aba": "insumos"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
@@ -129,12 +121,20 @@ window.DADOS = {
    "resumo": "O Instituto Coral é o mais novo parceiro do projeto Viva Perifa, iniciativa que promove a valorização da cultura e da identidade das comunidades periféricas por meio da arte urbana. Para a realização das intervenções...",
    "link": "http://www.revistaanamaco.com.br/instituto-coral-apoia-projeto-viva-perifa-e-transforma-por-meio-das-cores-",
    "aba": "geral"
+  },
+  {
+   "titulo": "Projeto Colonial, da Blumenau Iluminação, vence Prêmio Ser Humano",
+   "data": "21/12/2026",
+   "fonte": "Anamaco",
+   "resumo": "A Blumenau Iluminação é uma das empresas reconhecidas pelo Prêmio Ser Humano, realizado pela Associação Brasileira de Recursos Humanos Seccional Santa Catarina. A premiação valoriza empresas que contribuem para a...",
+   "link": "http://www.revistaanamaco.com.br/projeto-colonial-da-blumenau-iluminacao-vence-premio-ser-humano-",
+   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "25/12/2026"
+   "data": "26/12/2026"
   }
  },
  "mensais": {
