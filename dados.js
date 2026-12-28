@@ -1,30 +1,14 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "26/12/2026 18:15",
+ "atualizado_em": "28/12/2026 16:38",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "26/12/2026",
+   "data": "28/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
-  {
-   "titulo": "O Maior Parque Temático do Mundo Inteiramente Construído com Gelo e Neve",
-   "data": "26/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A atração, que ocupa 1,25 milhão de metros quadrados, reúne castelos iluminados, palácios imponentes, tobogãs espetaculares e um novo reino...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/parque-gelo-harbin-frozen/",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Agentes de Compras com IA Já Chegaram, e o Impacto no Varejo Está Só Começando",
-   "data": "25/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com agentes capazes de navegar, finalizar pedidos e comprar produtos espalhados pela internet, varejistas buscam formas de proteger a relação direta...",
-   "link": "https://forbes.com.br/forbes-tech/2026/12/agentes-de-compras-com-ia-ja-chegaram-e-o-impacto-no-varejo-esta-so-comecando/",
-   "aba": "demanda"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
@@ -134,7 +118,7 @@ window.DADOS = {
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "26/12/2026"
+   "data": "28/12/2026"
   }
  },
  "mensais": {
