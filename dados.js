@@ -1,10 +1,10 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "28/12/2026 16:38",
+ "atualizado_em": "29/12/2026 00:21",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "28/12/2026",
+   "data": "29/12/2026",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
@@ -89,36 +89,12 @@ window.DADOS = {
    "resumo": "Não existe um preço único do saco de cimento no Brasil. O valor muda por região, tipo, marca, quantidade e frete. Entenda os fatores que formam o preço, veja a referência fiscal mais recente e saiba como comparar...",
    "link": "https://cimento.org/quanto-custa-o-saco-de-cimento-por-que-nao-existe-um-preco-unico-no-brasil/",
    "aba": "insumos"
-  },
-  {
-   "titulo": "Leroy Merlin tem alta em vendas em novembro e avança no digital",
-   "data": "21/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Leroy Merlin encerrou o período da Black Friday que, para o varejista, aconteceu ao longo de todo o mês de novembro, com crescimento de 3,9% na comparação com o mesmo período do ano anterior",
-   "link": "http://www.revistaanamaco.com.br/leroy-merlin-tem-alta-em-vendas-em-novembro-e-avanca-no-digital-",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "Instituto Coral apoia projeto Viva Perifa e transforma por meio das cores",
-   "data": "21/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "O Instituto Coral é o mais novo parceiro do projeto Viva Perifa, iniciativa que promove a valorização da cultura e da identidade das comunidades periféricas por meio da arte urbana. Para a realização das intervenções...",
-   "link": "http://www.revistaanamaco.com.br/instituto-coral-apoia-projeto-viva-perifa-e-transforma-por-meio-das-cores-",
-   "aba": "geral"
-  },
-  {
-   "titulo": "Projeto Colonial, da Blumenau Iluminação, vence Prêmio Ser Humano",
-   "data": "21/12/2026",
-   "fonte": "Anamaco",
-   "resumo": "A Blumenau Iluminação é uma das empresas reconhecidas pelo Prêmio Ser Humano, realizado pela Associação Brasileira de Recursos Humanos Seccional Santa Catarina. A premiação valoriza empresas que contribuem para a...",
-   "link": "http://www.revistaanamaco.com.br/projeto-colonial-da-blumenau-iluminacao-vence-premio-ser-humano-",
-   "aba": "geral"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "28/12/2026"
+   "data": "29/12/2026"
   }
  },
  "mensais": {
