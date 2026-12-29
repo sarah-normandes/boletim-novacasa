@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "29/12/2026 00:21",
+ "atualizado_em": "29/12/2026 13:54",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,6 +9,22 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  {
+   "titulo": "Fundo imobiliário fecha compra de imóvel locado para Rede D’or (RDOR3); veja impacto na cota",
+   "data": "29/12/2026",
+   "fonte": "MoneyTimes",
+   "resumo": "O fundo imobiliário Pátria Renda Urbana (HGRU11), da Pátria Investimentos, informou que concluiu a aquisição do Edifício Standard Building, localizado no centro do Rio de Janeiro, por R$ 79,3 milhões, valor pago à...",
+   "link": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-compra-de-imovel-locado-para-rede-dor-rdor3-veja-impacto-na-cota/",
+   "aba": "demanda"
+  },
+  {
+   "titulo": "Fundo imobiliário tem valorização em imóveis e patrimônio sobe mais de 21%; Ifix recua",
+   "data": "29/12/2026",
+   "fonte": "MoneyTimes",
+   "resumo": "O fundo de investimento imobiliário BB Renda Corporativa (BBRC11) informou, nesta terça-feira (29), a conclusão do laudo de avaliação dos ativos imobiliários que compõem sua carteira, com impacto positivo de 21,52%...",
+   "link": "https://www.moneytimes.com.br/fundo-imobiliario-tem-valorizacao-em-imoveis-e-patrimonio-sobe-2152-ifix-recua-jcav/",
+   "aba": "demanda"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
