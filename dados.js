@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "29/12/2026 13:54",
+ "atualizado_em": "29/12/2026 19:57",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -11,20 +11,20 @@ window.DADOS = {
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
-   "titulo": "Fundo imobiliário fecha compra de imóvel locado para Rede D’or (RDOR3); veja impacto na cota",
+   "titulo": "Natal Acelera O Varejo E Impulsiona Demanda Por Galpões Logísticos Urbanos",
    "data": "29/12/2026",
-   "fonte": "MoneyTimes",
-   "resumo": "O fundo imobiliário Pátria Renda Urbana (HGRU11), da Pátria Investimentos, informou que concluiu a aquisição do Edifício Standard Building, localizado no centro do Rio de Janeiro, por R$ 79,3 milhões, valor pago à...",
-   "link": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-compra-de-imovel-locado-para-rede-dor-rdor3-veja-impacto-na-cota/",
+   "fonte": "Forbes",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com a expansão do comércio eletrônico e a pressão por entregas rápidas, galpões próximos aos centros de consumo ganham relevância estratégica na...",
+   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/natal-acelera-o-varejo-e-impulsiona-demanda-por-galpoes-logisticos-urbanos/",
    "aba": "demanda"
   },
   {
-   "titulo": "Fundo imobiliário tem valorização em imóveis e patrimônio sobe mais de 21%; Ifix recua",
+   "titulo": "CSN busca fechar empréstimo de até R$ 6 bi ligado à venda de unidade de cimento, dizem fontes",
    "data": "29/12/2026",
    "fonte": "MoneyTimes",
-   "resumo": "O fundo de investimento imobiliário BB Renda Corporativa (BBRC11) informou, nesta terça-feira (29), a conclusão do laudo de avaliação dos ativos imobiliários que compõem sua carteira, com impacto positivo de 21,52%...",
-   "link": "https://www.moneytimes.com.br/fundo-imobiliario-tem-valorizacao-em-imoveis-e-patrimonio-sobe-2152-ifix-recua-jcav/",
-   "aba": "demanda"
+   "resumo": "A CSN tenta obter um empréstimo de R$ 5 bilhões a R$ 6 bilhões até quarta-feira, disseram à Reuters quatro pessoas familiarizadas com o assunto. O valor representaria um adiantamento sobre os recursos esperados com a...",
+   "link": "https://www.moneytimes.com.br/csn-busca-fechar-emprestimo-de-ate-r6-bi-ligado-a-venda-de-unidade-de-cimento-dizem-fontes-jcav/",
+   "aba": "insumos"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
