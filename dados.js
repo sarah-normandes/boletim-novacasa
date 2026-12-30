@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "30/12/2026 13:43",
+ "atualizado_em": "30/12/2026 20:08",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
@@ -9,14 +9,6 @@ window.DADOS = {
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
-  {
-   "titulo": "Natal Acelera O Varejo E Impulsiona Demanda Por Galpões Logísticos Urbanos",
-   "data": "29/12/2026",
-   "fonte": "Forbes",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com a expansão do comércio eletrônico e a pressão por entregas rápidas, galpões próximos aos centros de consumo ganham relevância estratégica na...",
-   "link": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/natal-acelera-o-varejo-e-impulsiona-demanda-por-galpoes-logisticos-urbanos/",
-   "aba": "demanda"
   },
   {
    "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
