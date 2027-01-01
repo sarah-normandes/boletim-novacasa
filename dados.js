@@ -1,36 +1,28 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "31/12/2026 19:59",
+ "atualizado_em": "01/01/2027 14:01",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "31/12/2026",
+   "data": "01/01/2027",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
    "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
   {
-   "titulo": "Drawback e resina importada: o que muda para quem exporta embalagens?",
-   "data": "24/12/2026",
+   "titulo": "Duas cotações dos EUA, dois antidumpings: o que mudou na compra de PE em 30 de dezembro",
+   "data": "01/01/2027",
    "fonte": "PlásticoNews",
-   "resumo": "Receita Federal e CGIBS dispensaram temporariamente a habilitação adicional de IBS e CBS para beneficiários do drawback suspensão. Veja o que muda na comparação entre uma resina importada para venda no Brasil e um...",
-   "link": "https://plasticonews.org/drawback-e-resina-importada-o-que-muda-para-quem-exporta-embalagens/",
-   "aba": "insumos"
-  },
-  {
-   "titulo": "IBS e CBS: o prazo maior não adia o imposto da resina importada",
-   "data": "24/12/2026",
-   "fonte": "PlásticoNews",
-   "resumo": "A extensão dos prazos de IBS e CBS em 2027 não vale para importações de bens materiais. Veja onde entra o antidumping do PE e como distinguir desembolso e crédito na cotação.",
-   "link": "https://plasticonews.org/ibs-e-cbs-o-prazo-maior-nao-adia-o-imposto-da-resina-importada/",
+   "resumo": "Desde 30/12/2026, o antidumping de resinas de polietileno abrangidas pela Resolução Gecex 1.005/2026 é de US$ 323,16/t no Canadá e de US$ 207,59/t ou US$ 711,39/t nos EUA. Veja o impacto em uma compra de 20 toneladas.",
+   "link": "https://plasticonews.org/duas-cotacoes-dos-eua-dois-antidumpings-o-que-mudou-na-compra-de-pe-em-30-de-dezembro/",
    "aba": "insumos"
   }
  ],
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "31/12/2026"
+   "data": "01/01/2027"
   }
  },
  "mensais": {
