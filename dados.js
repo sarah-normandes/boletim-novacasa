@@ -1,10 +1,10 @@
 // Gerado automaticamente por atualizar.py - nao edite a mao
 window.DADOS = {
- "atualizado_em": "01/01/2027 20:04",
+ "atualizado_em": "02/01/2027 12:56",
  "manchetes": [
   {
    "titulo": "Selic mantida em 13,75% ao ano",
-   "data": "01/01/2027",
+   "data": "02/01/2027",
    "fonte": "Banco Central",
    "aba": "custos",
    "resumo": "Taxa basica segue em 13,75%, sem mudanca na ultima decisao do Copom. Custo do credito estavel: sem novo estimulo nem freio para reforma e construcao no curto prazo; planejamento de compra segue o cenario atual.",
@@ -22,7 +22,7 @@ window.DADOS = {
  "diarios": {
   "selic": {
    "valor": 13.75,
-   "data": "01/01/2027"
+   "data": "02/01/2027"
   }
  },
  "mensais": {
